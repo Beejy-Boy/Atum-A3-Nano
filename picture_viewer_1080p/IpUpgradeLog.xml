@@ -131,3 +131,83 @@
  <old_version>1.2</old_version>
  <new_version>1.3</new_version>
 </ip>
+
+<ip name="System ID Peripheral IP">
+ <timestamp>2026-08-05T19:35:20.995939600</timestamp>
+ <file></file>
+ <old_version>19.1.8</old_version>
+ <new_version>20.0.0</new_version>
+</ip>
+
+<ip name="intel_vvp_cvo">
+ <timestamp>2026-08-05T19:41:55.569720700</timestamp>
+ <file>ip/nios_system/nios_system_intel_vvp_cvo_0.ip</file>
+ <old_version>24.4.0</old_version>
+ <new_version>24.5.0</new_version>
+ <changes>
+  <change>24.5.0</change>
+  <change>No functional change, minor fix to agent interface handler</change>
+  <change>No functional change, minor fix to agent interface to handle clock-crossing for interrupts</change>
+ </changes>
+</ip>
+
+<ip name="intel_vvp_fr2cv">
+ <timestamp>2026-08-05T19:41:56.199716200</timestamp>
+ <file>ip/nios_system/nios_system_intel_vvp_fr2cv_0.ip</file>
+ <old_version>24.3.0</old_version>
+ <new_version>24.4.0</new_version>
+ <changes>
+  <change>24.4.0</change>
+  <change>No functional change, minor fix to agent interface handler</change>
+  <change>No functional change, minor fix to agent interface to handle clock-crossing for interrupts</change>
+ </changes>
+</ip>
+
+<ip name="intel_vvp_scaler">
+ <timestamp>2026-08-05T19:41:57.399239600</timestamp>
+ <file>ip/nios_system/nios_system_intel_vvp_scaler_1.ip</file>
+ <old_version>24.5.0</old_version>
+ <new_version>24.6.0</new_version>
+ <changes>
+  <change>24.6.0</change>
+  <change>No functional change, minor fix to agent interface handler</change>
+  <change>Fix incorrect output with horizontal upscaling to 64K in Lite mode and with vertical scaling disabled</change>
+ </changes>
+</ip>
+
+<ip name="intel_vvp_vfr">
+ <timestamp>2026-08-05T19:41:58.547888600</timestamp>
+ <file>ip/nios_system/nios_system_intel_vvp_vfr_0.ip</file>
+ <old_version>24.5.0</old_version>
+ <new_version>24.6.0</new_version>
+ <changes>
+  <change>24.6.0</change>
+  <change>No functional change, minor fix to agent interface handler</change>
+  <change>No functional change, minor fix to agent interface to handle clock-crossing for interrupts</change>
+ </changes>
+</ip>
+
+<ip name="altera_iopll">
+ <timestamp>2026-08-05T19:41:59.907022400</timestamp>
+ <file>ip/nios_system/iopll.ip</file>
+ <old_version>20.0.0</old_version>
+ <new_version>21.0.0</new_version>
+</ip>
+
+<ip name="altera_iopll">
+ <timestamp>2026-08-05T19:42:00.433921400</timestamp>
+ <file>ip/nios_system/nios_system_iopll_0.ip</file>
+ <old_version>20.0.0</old_version>
+ <new_version>21.0.0</new_version>
+</ip>
+
+<ip name="altera_avalon_jtag_uart">
+ <timestamp>2026-08-05T19:42:01.033537400</timestamp>
+ <file>ip/nios_system/jtag_uart.ip</file>
+ <old_version>19.3.0</old_version>
+ <new_version>19.3.1</new_version>
+ <changes>
+  <change>19.3.1</change>
+  <change> Add supported device family. </change>
+ </changes>
+</ip>

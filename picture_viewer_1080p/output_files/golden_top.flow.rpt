@@ -1,0 +1,185 @@
+Flow report for golden_top
+Wed Aug  5 20:04:08 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Flow Summary
+  2. Flow Settings
+  3. Flow Non-Default Global Settings
+  4. Flow Elapsed Time
+  5. Flow OS Summary
+  6. Flow Log
+  7. Legal Notice
+
+
+
++------------------------------------------------------------------------------+
+; Flow Summary                                                                 ;
++---------------------------------+--------------------------------------------+
+; Flow Status                     ; Successful - Wed Aug  5 20:04:07 2026      ;
+; Quartus Prime Version           ; 25.3.0 Build 109 09/24/2025 SC Pro Edition ;
+; Revision Name                   ; golden_top                                 ;
+; Top-level Entity Name           ; golden_top                                 ;
+; Family                          ; Agilex 3                                   ;
+; Device                          ; A3CZ135BB18AE7S                            ;
+; Timing Models                   ; Final                                      ;
+; Power Models                    ; Final                                      ;
+; Device Status                   ; Final                                      ;
+; Logic utilization (in ALMs)     ; 6,869 / 45,800 ( 15 % )                    ;
+; Total dedicated logic registers ; 8801                                       ;
+; Total pins                      ; 69 / 208 ( 33 % )                          ;
+; Total block memory bits         ; 4,293,056 / 7,229,440 ( 59 % )             ;
+; Total RAM Blocks                ; 274 / 353 ( 78 % )                         ;
+; Total DSP Blocks                ; 5 / 184 ( 3 % )                            ;
+; Total HSSI HPS                  ; 0 / 1 ( 0 % )                              ;
+; Total PLLs                      ; 1 / 11 ( 9 % )                             ;
++---------------------------------+--------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 08/05/2026 19:57:26 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; golden_top          ;
++-------------------+---------------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                                                                                                     ;
++----------------------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
+; Assignment Name            ; Value                                                                                                                                        ; Default Value ; Entity Name ; Section Id ;
++----------------------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
+; COMPILER_SIGNATURE_ID      ; 20702284628307.178592384633284                                                                                                               ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/agilex_reset_release/agilex_reset_release.cmp                                 ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/agilex_reset_release.ip                                                       ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_33284_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.cmp       ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_33284_0/sld/ipgen/alt_sld_fab_0.ip                      ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/clock_in/clock_in.cmp                                          ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/clock_in.ip                                                    ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/core_sdram_axi4/core_sdram_axi4.cmp                            ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/core_sdram_axi4.ip                                             ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/iopll/iopll.cmp                                                ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/iopll.ip                                                       ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/jtag_uart/jtag_uart.cmp                                        ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/jtag_uart.ip                                                   ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/mm_bridge_peripheral/mm_bridge_peripheral.cmp                  ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/mm_bridge_peripheral.ip                                        ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_clock_bridge_0/nios_system_clock_bridge_0.cmp      ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_clock_bridge_0.ip                                  ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_timer_0/nios_system_timer_0.cmp                    ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_timer_0.ip                                         ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/niosv_g/niosv_g.cmp                                            ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/niosv_g.ip                                                     ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/onchip_memory/onchip_memory.cmp                                ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/onchip_memory.ip                                               ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_key/pio_key.cmp                                            ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_key.ip                                                     ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_led/pio_led.cmp                                            ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_led.ip                                                     ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_sw/pio_sw.cmp                                              ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_sw.ip                                                      ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_bridge/reset_bridge.cmp                                  ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_bridge.ip                                                ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_in/reset_in.cmp                                          ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_in.ip                                                    ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_release/reset_release.cmp                                ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_release.ip                                               ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sysid_qsys.cmp                                      ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys.ip                                                  ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/nios_system/nios_system.cmp                                                   ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/nios_system.qsys                                                              ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/vga_pll/vga_pll.cmp                                                           ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/vga_pll.ip                                                                    ; --            ; --          ; --         ;
+; POWER_APPLY_THERMAL_MARGIN ; ADDITIONAL                                                                                                                                   ; Off           ; --          ; --         ;
+; PROJECT_OUTPUT_DIRECTORY   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/output_files                                                                  ; --            ; --          ; --         ;
+; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/jtag_uart/jtag_uart.regmap                                     ; --            ; --          ; --         ;
+; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_timer_0/nios_system_timer_0.regmap                 ; --            ; --          ; --         ;
+; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_key/pio_key.regmap                                         ; --            ; --          ; --         ;
+; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_led/pio_led.regmap                                         ; --            ; --          ; --         ;
+; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_sw/pio_sw.regmap                                           ; --            ; --          ; --         ;
+; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sysid_qsys.regmap                                   ; --            ; --          ; --         ;
+; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/nios_system/nios_system.regmap                                                ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/agilex_reset_release/agilex_reset_release.sopcinfo                            ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_33284_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.sopcinfo  ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/clock_in/clock_in.sopcinfo                                     ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/core_sdram_axi4/core_sdram_axi4.sopcinfo                       ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/iopll/iopll.sopcinfo                                           ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/jtag_uart/jtag_uart.sopcinfo                                   ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/mm_bridge_peripheral/mm_bridge_peripheral.sopcinfo             ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_clock_bridge_0/nios_system_clock_bridge_0.sopcinfo ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_timer_0/nios_system_timer_0.sopcinfo               ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/niosv_g/niosv_g.sopcinfo                                       ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/onchip_memory/onchip_memory.sopcinfo                           ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_key/pio_key.sopcinfo                                       ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_led/pio_led.sopcinfo                                       ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_sw/pio_sw.sopcinfo                                         ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_bridge/reset_bridge.sopcinfo                             ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_in/reset_in.sopcinfo                                     ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_release/reset_release.sopcinfo                           ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sysid_qsys.sopcinfo                                 ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/nios_system/nios_system.sopcinfo                                              ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/vga_pll/vga_pll.sopcinfo                                                      ; --            ; --          ; --         ;
++----------------------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
+
+
++------------------------------------------------------+
+; Flow Elapsed Time                                    ;
++-----------------+--------------+---------------------+
+; Module Name     ; Elapsed Time ; Peak Virtual Memory ;
++-----------------+--------------+---------------------+
+; Synthesis       ; 00:01:38     ; 1379 MB             ;
+; Fitter          ; 00:04:26     ; 7532 MB             ;
+; Timing Analyzer ; 00:00:12     ; 1475 MB             ;
+; Assembler       ; 00:00:19     ; 2844 MB             ;
+; Total           ; 00:06:35     ; --                  ;
++-----------------+--------------+---------------------+
+
+
++-------------------------------------------------------------------------------+
+; Flow OS Summary                                                               ;
++-----------------+------------------+------------+------------+----------------+
+; Module Name     ; Machine Hostname ; OS Name    ; OS Version ; Processor type ;
++-----------------+------------------+------------+------------+----------------+
+; Synthesis       ; BeejPro          ; Windows 11 ; 10.0.26200 ; x86_64         ;
+; Fitter          ; BeejPro          ; Windows 11 ; 10.0.26200 ; x86_64         ;
+; Timing Analyzer ; BeejPro          ; Windows 11 ; 10.0.26200 ; x86_64         ;
+; Assembler       ; BeejPro          ; Windows 11 ; 10.0.26200 ; x86_64         ;
++-----------------+------------------+------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_syn --read_settings_files=on --write_settings_files=off golden_top -c golden_top
+quartus_fit --read_settings_files=on --write_settings_files=off golden_top -c golden_top
+quartus_sta golden_top -c golden_top --mode=finalize
+quartus_asm --read_settings_files=on --write_settings_files=off golden_top -c golden_top
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+

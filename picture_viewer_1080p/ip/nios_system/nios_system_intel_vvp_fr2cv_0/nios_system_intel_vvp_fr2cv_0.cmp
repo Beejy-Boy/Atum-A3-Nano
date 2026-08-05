@@ -1,0 +1,21 @@
+	component nios_system_intel_vvp_fr2cv_0 is
+		port (
+			cv_clk_out_clk           : out std_logic;                                        -- clk
+			cv_vid_out_vid_data      : out std_logic_vector(23 downto 0);                    -- vid_data
+			cv_vid_out_underflow     : out std_logic;                                        -- underflow
+			cv_vid_out_vid_datavalid : out std_logic;                                        -- vid_datavalid
+			cv_vid_out_vid_v_sync    : out std_logic;                                        -- vid_v_sync
+			cv_vid_out_vid_h_sync    : out std_logic;                                        -- vid_h_sync
+			cv_vid_out_vid_f         : out std_logic;                                        -- vid_f
+			cv_vid_out_vid_h         : out std_logic;                                        -- vid_h
+			cv_vid_out_vid_v         : out std_logic;                                        -- vid_v
+			axi4s_fr_vid_in_tdata    : in  std_logic_vector(31 downto 0) := (others => 'X'); -- tdata
+			axi4s_fr_vid_in_tvalid   : in  std_logic                     := 'X';             -- tvalid
+			axi4s_fr_vid_in_tready   : out std_logic;                                        -- tready
+			axi4s_fr_vid_in_tlast    : in  std_logic                     := 'X';             -- tlast
+			axi4s_fr_vid_in_tuser    : in  std_logic_vector(3 downto 0)  := (others => 'X'); -- tuser
+			vid_clock_clk            : in  std_logic                     := 'X';             -- clk
+			vid_reset_reset          : in  std_logic                     := 'X'              -- reset
+		);
+	end component nios_system_intel_vvp_fr2cv_0;
+

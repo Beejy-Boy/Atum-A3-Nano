@@ -1,0 +1,67 @@
+IP Generation Report
+Wed Aug  5 19:57:23 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Settings
+  2. IP Summary
+  3. Generation Stages
+
+
+
++-----------------------------------------------+
+; Settings                                      ;
++------------------------+----------------------+
+; Option                 ; Setting              ;
++------------------------+----------------------+
+; IP Regeneration Policy ; Never Regenerate IPs ;
+; Parallel Enabled       ; true                 ;
+; Processes Spawned      ; 6                    ;
++------------------------+----------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------+
+; IP Summary                                                                                                                         ;
++-----------------------------------------------------------------------------------------------------------------+------------------+
+; IP File                                                                                                         ; Elapsed Time (s) ;
++-----------------------------------------------------------------------------------------------------------------+------------------+
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_release.ip                  ; 2.718            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_sw.ip                         ; 2.847            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/niosv_g.ip                        ; 6.158            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_led.ip                        ; 3.328            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_terasic_sdio_0.ip     ; 2.108            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/core_sdram_axi4.ip                ; 0.701            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/nios_system.qsys                                 ; 28.694           ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_key.ip                        ; 1.597            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_clock_bridge_0.ip     ; 0.551            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_bridge.ip                   ; 0.644            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/reset_in.ip                       ; 0.54             ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_pio_0.ip              ; 1.415            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/agilex_reset_release.ip                          ; 0.46             ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/mm_bridge_peripheral.ip           ; 0.802            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_fr2cv_0.ip  ; 1.412            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_scaler_1.ip ; 2.546            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_cvo_0.ip    ; 1.543            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/onchip_memory.ip                  ; 0.592            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/vga_pll.ip                                       ; 1.291            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/jtag_uart.ip                      ; 0.573            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_iopll_0.ip            ; 1.847            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/clock_in.ip                       ; 0.387            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_vfr_0.ip    ; 7.744            ;
+; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/iopll.ip                          ; 1.75             ;
++-----------------------------------------------------------------------------------------------------------------+------------------+
+
+
++------------------------------------+
+; Generation Stages                  ;
++-----------------+------------------+
+; Stage           ; Elapsed Time (s) ;
++-----------------+------------------+
+; Qsys Validation ; 0.0              ;
+; Qsys Generation ; 0                ;
++-----------------+------------------+
+
+

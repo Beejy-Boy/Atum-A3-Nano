@@ -7,7 +7,7 @@ set_global_assignment -name FAMILY "Agilex 3"
 set_global_assignment -name DEVICE A3CZ135BB18AE7S
 set_global_assignment -name TOP_LEVEL_ENTITY golden_top
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION "25.1.0 Pro Edition"
-set_global_assignment -name LAST_QUARTUS_VERSION "25.1.0 Pro Edition"
+set_global_assignment -name LAST_QUARTUS_VERSION "25.3.0 Pro Edition"
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "Mon May 12 17:38:06 2025"
 set_global_assignment -name DEVICE_FILTER_PACKAGE VPBGA
 #============================================================
@@ -455,11 +455,15 @@ set_global_assignment -name DEVICE_INITIALIZATION_CLOCK OSC_CLK_1_125MHZ
 
 #============================================================
 set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_instance_assignment -name PARTITION_COLOUR 4282842367 -to golden_top -entity golden_top
+set_instance_assignment -name PARTITION_COLOUR 4283891596 -to auto_fab_0 -entity golden_top
+set_global_assignment -name OPTIMIZATION_MODE BALANCED
+
+set_global_assignment -name ON_CHIP_BITSTREAM_DECOMPRESSION OFF
+set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL
+set_global_assignment -name BOARD default
 set_global_assignment -name HEX_FILE ram.hex
 set_global_assignment -name SYSTEMVERILOG_FILE hyper_pipe.sv
-set_global_assignment -name VERILOG_FILE HDMI_I2C/I2C_WRITE_WDATA.v
-set_global_assignment -name VERILOG_FILE HDMI_I2C/I2C_HDMI_Config.v
-set_global_assignment -name VERILOG_FILE HDMI_I2C/I2C_Controller.v
 set_global_assignment -name VERILOG_FILE golden_top.v
 set_global_assignment -name SDC_FILE golden_top.sdc
 set_global_assignment -name IP_FILE ip/nios_system/clock_in.ip
@@ -478,21 +482,7 @@ set_global_assignment -name IP_FILE ip/nios_system/pio_key.ip
 set_global_assignment -name IP_FILE ip/nios_system/core_sdram_axi4.ip
 set_global_assignment -name QSYS_FILE nios_system.qsys
 set_global_assignment -name SDC_FILE golden_top_post.sdc
-set_instance_assignment -name PARTITION_COLOUR 4282842367 -to golden_top -entity golden_top
-set_instance_assignment -name PARTITION_COLOUR 4283891596 -to auto_fab_0 -entity golden_top
-set_global_assignment -name IP_FILE ip/nios_system/nios_system_intel_vvp_vfr_0.ip
-set_global_assignment -name IP_FILE ip/nios_system/nios_system_intel_vvp_cvo_0.ip
-set_global_assignment -name IP_FILE ip/nios_system/nios_system_intel_vvp_fr2cv_0.ip
 set_global_assignment -name IP_FILE agilex_reset_release.ip
-set_global_assignment -name IP_FILE ip/nios_system/nios_system_pio_0.ip
-set_global_assignment -name OPTIMIZATION_MODE BALANCED
 set_global_assignment -name IP_FILE vga_pll.ip
 set_global_assignment -name IP_FILE ip/nios_system/nios_system_clock_bridge_0.ip
-set_global_assignment -name IP_FILE ip/nios_system/nios_system_iopll_0.ip
-
-set_global_assignment -name VERILOG_FILE ip/terasic_sdcard/sdio.v
-set_global_assignment -name IP_FILE ip/nios_system/nios_system_terasic_sdio_0.ip
-set_global_assignment -name ON_CHIP_BITSTREAM_DECOMPRESSION OFF
-set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL
-set_global_assignment -name BOARD default
-set_global_assignment -name IP_FILE ip/nios_system/nios_system_intel_vvp_scaler_1.ip
+set_global_assignment -name IP_FILE ip/nios_system/nios_system_timer_0.ip

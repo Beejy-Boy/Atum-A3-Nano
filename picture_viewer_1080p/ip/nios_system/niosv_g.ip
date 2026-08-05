@@ -13,17 +13,17 @@ Intel and sold by Intel or its authorized distributors.  Please
 refer to the applicable agreement for further details, at
 https://fpgasoftware.intel.com/eula.-->
 <ipxact:component xmlns:altera="http://www.altera.com/XMLSchema/IPXact2014/extensions" xmlns:ipxact="http://www.accellera.org/XMLSchema/IPXACT/1685-2014">
-  <ipxact:vendor>Intel Corporation</ipxact:vendor>
+  <ipxact:vendor>Altera Corporation</ipxact:vendor>
   <ipxact:library>niosv_g</ipxact:library>
   <ipxact:name>niosv_g</ipxact:name>
   <ipxact:version>4.0.0</ipxact:version>
   <ipxact:busInterfaces>
     <ipxact:busInterface>
       <ipxact:name>clk</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="clock" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="clock" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="clock" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="clock" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -57,10 +57,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>reset</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="reset" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="reset" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="reset" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="reset" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -89,10 +89,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>platform_irq_rx</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="interrupt" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="interrupt" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="interrupt" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="interrupt" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -136,10 +136,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>instruction_manager</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="axi4" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="axi4" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="axi4" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="axi4" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -372,6 +372,11 @@ https://fpgasoftware.intel.com/eula.-->
           <ipxact:displayName>Associated reset</ipxact:displayName>
           <ipxact:value>reset</ipxact:value>
         </ipxact:parameter>
+        <ipxact:parameter parameterId="optionalAssociatedReset" type="bit">
+          <ipxact:name>optionalAssociatedReset</ipxact:name>
+          <ipxact:displayName>Optional associated reset</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
         <ipxact:parameter parameterId="trustzoneAware" type="bit">
           <ipxact:name>trustzoneAware</ipxact:name>
           <ipxact:displayName>TrustZone-aware</ipxact:displayName>
@@ -481,10 +486,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>data_manager</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="axi4" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="axi4" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="axi4" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="axi4" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -701,6 +706,11 @@ https://fpgasoftware.intel.com/eula.-->
           <ipxact:displayName>Associated reset</ipxact:displayName>
           <ipxact:value>reset</ipxact:value>
         </ipxact:parameter>
+        <ipxact:parameter parameterId="optionalAssociatedReset" type="bit">
+          <ipxact:name>optionalAssociatedReset</ipxact:name>
+          <ipxact:displayName>Optional associated reset</ipxact:displayName>
+          <ipxact:value>false</ipxact:value>
+        </ipxact:parameter>
         <ipxact:parameter parameterId="trustzoneAware" type="bit">
           <ipxact:name>trustzoneAware</ipxact:name>
           <ipxact:displayName>TrustZone-aware</ipxact:displayName>
@@ -810,10 +820,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>timer_sw_agent</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="avalon" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="avalon" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="avalon" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -1179,10 +1189,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>dm_agent</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="avalon" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="avalon" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="avalon" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="avalon" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -1540,10 +1550,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>dbg_reset_out</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="reset" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="reset" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="reset" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="reset" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -1592,10 +1602,10 @@ https://fpgasoftware.intel.com/eula.-->
     </ipxact:busInterface>
     <ipxact:busInterface>
       <ipxact:name>ndm_reset_in</ipxact:name>
-      <ipxact:busType vendor="intel" library="intel" name="reset" version="25.1"></ipxact:busType>
+      <ipxact:busType vendor="intel" library="intel" name="reset" version="25.3"></ipxact:busType>
       <ipxact:abstractionTypes>
         <ipxact:abstractionType>
-          <ipxact:abstractionRef vendor="intel" library="intel" name="reset" version="25.1"></ipxact:abstractionRef>
+          <ipxact:abstractionRef vendor="intel" library="intel" name="reset" version="25.3"></ipxact:abstractionRef>
           <ipxact:portMaps>
             <ipxact:portMap>
               <ipxact:logicalPort>
@@ -2762,7 +2772,7 @@ https://fpgasoftware.intel.com/eula.-->
   </ipxact:model>
   <ipxact:vendorExtensions>
     <altera:entity_info>
-      <ipxact:vendor>Intel Corporation</ipxact:vendor>
+      <ipxact:vendor>Altera Corporation</ipxact:vendor>
       <ipxact:library>niosv_g</ipxact:library>
       <ipxact:name>intel_niosv_g</ipxact:name>
       <ipxact:version>4.0.0</ipxact:version>
@@ -2782,7 +2792,7 @@ https://fpgasoftware.intel.com/eula.-->
         <ipxact:parameter parameterId="dataSlaveMapParam" type="string">
           <ipxact:name>dataSlaveMapParam</ipxact:name>
           <ipxact:displayName>dataSlaveMapParam</ipxact:displayName>
-          <ipxact:value>&lt;address-map&gt;&lt;slave name='niosv_g.dm_agent' start='0x0' end='0x10000' datawidth='32' /&gt;&lt;slave name='niosv_g.timer_sw_agent' start='0x11000' end='0x11040' datawidth='32' /&gt;&lt;slave name='intel_vvp_vfr.av_mm_control_agent' start='0x80000' end='0x80400' datawidth='32' /&gt;&lt;slave name='pio_fsync_out.s1' start='0x80400' end='0x80410' datawidth='32' /&gt;&lt;slave name='pio_key.s1' start='0x80410' end='0x80420' datawidth='32' /&gt;&lt;slave name='pio_led.s1' start='0x80420' end='0x80430' datawidth='32' /&gt;&lt;slave name='pio_sw.s1' start='0x80430' end='0x80440' datawidth='32' /&gt;&lt;slave name='sysid_qsys.control_slave' start='0x80440' end='0x80448' datawidth='32' /&gt;&lt;slave name='jtag_uart.avalon_jtag_slave' start='0x80448' end='0x80450' datawidth='32' /&gt;&lt;slave name='terasic_sdcard.avalon_slave' start='0x90000' end='0x91000' datawidth='8' /&gt;&lt;slave name='onchip_memory.s1' start='0x100000' end='0x17FFF8' datawidth='32' /&gt;&lt;slave name='sdram.axi4_slave' start='0x4000000' end='0x8000000' datawidth='64' /&gt;&lt;/address-map&gt;</ipxact:value>
+          <ipxact:value>&lt;address-map&gt;&lt;slave name='niosv_g.dm_agent' start='0x0' end='0x10000' datawidth='32' /&gt;&lt;slave name='niosv_g.timer_sw_agent' start='0x10000' end='0x10040' datawidth='32' /&gt;&lt;slave name='sys_clk.s1' start='0x10040' end='0x10060' datawidth='16' /&gt;&lt;slave name='pio_key.s1' start='0x80000' end='0x80010' datawidth='32' /&gt;&lt;slave name='pio_led.s1' start='0x80010' end='0x80020' datawidth='32' /&gt;&lt;slave name='pio_sw.s1' start='0x80020' end='0x80030' datawidth='32' /&gt;&lt;slave name='sysid_qsys.control_slave' start='0x80030' end='0x80038' datawidth='32' /&gt;&lt;slave name='jtag_uart.avalon_jtag_slave' start='0x80038' end='0x80040' datawidth='32' /&gt;&lt;slave name='onchip_memory.s1' start='0x100000' end='0x17FFF8' datawidth='32' /&gt;&lt;slave name='sdram.axi4_slave' start='0x4000000' end='0x8000000' datawidth='64' /&gt;&lt;/address-map&gt;</ipxact:value>
         </ipxact:parameter>
         <ipxact:parameter parameterId="enableMulDiv" type="bit">
           <ipxact:name>enableMulDiv</ipxact:name>
@@ -2792,7 +2802,7 @@ https://fpgasoftware.intel.com/eula.-->
         <ipxact:parameter parameterId="enableFPU" type="bit">
           <ipxact:name>enableFPU</ipxact:name>
           <ipxact:displayName>Enable Floating Point Unit</ipxact:displayName>
-          <ipxact:value>false</ipxact:value>
+          <ipxact:value>true</ipxact:value>
         </ipxact:parameter>
         <ipxact:parameter parameterId="enableBranchPrediction" type="bit">
           <ipxact:name>enableBranchPrediction</ipxact:name>
@@ -3142,7 +3152,7 @@ https://fpgasoftware.intel.com/eula.-->
         </ipxact:parameter>
         <ipxact:parameter parameterId="embeddedsw.CMacro.MTIME_OFFSET" type="string">
           <ipxact:name>embeddedsw.CMacro.MTIME_OFFSET</ipxact:name>
-          <ipxact:value>0x00011000</ipxact:value>
+          <ipxact:value>0x00010000</ipxact:value>
         </ipxact:parameter>
         <ipxact:parameter parameterId="embeddedsw.CMacro.NIOSV_CORE_VARIANT" type="string">
           <ipxact:name>embeddedsw.CMacro.NIOSV_CORE_VARIANT</ipxact:name>
@@ -3214,7 +3224,7 @@ https://fpgasoftware.intel.com/eula.-->
         </ipxact:parameter>
         <ipxact:parameter parameterId="embeddedsw.configuration.fpuEnabled" type="string">
           <ipxact:name>embeddedsw.configuration.fpuEnabled</ipxact:name>
-          <ipxact:value>0</ipxact:value>
+          <ipxact:value>1</ipxact:value>
         </ipxact:parameter>
         <ipxact:parameter parameterId="embeddedsw.configuration.fsqrtFdivDisabled" type="string">
           <ipxact:name>embeddedsw.configuration.fsqrtFdivDisabled</ipxact:name>
@@ -3691,6 +3701,10 @@ https://fpgasoftware.intel.com/eula.-->
                         &lt;value&gt;reset&lt;/value&gt;
                     &lt;/entry&gt;
                     &lt;entry&gt;
+                        &lt;key&gt;optionalAssociatedReset&lt;/key&gt;
+                        &lt;value&gt;false&lt;/value&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
                         &lt;key&gt;trustzoneAware&lt;/key&gt;
                         &lt;value&gt;true&lt;/value&gt;
                     &lt;/entry&gt;
@@ -4020,6 +4034,10 @@ https://fpgasoftware.intel.com/eula.-->
                     &lt;entry&gt;
                         &lt;key&gt;associatedReset&lt;/key&gt;
                         &lt;value&gt;reset&lt;/value&gt;
+                    &lt;/entry&gt;
+                    &lt;entry&gt;
+                        &lt;key&gt;optionalAssociatedReset&lt;/key&gt;
+                        &lt;value&gt;false&lt;/value&gt;
                     &lt;/entry&gt;
                     &lt;entry&gt;
                         &lt;key&gt;trustzoneAware&lt;/key&gt;
@@ -4835,7 +4853,7 @@ https://fpgasoftware.intel.com/eula.-->
                 &lt;suppliedSystemInfos&gt;
                     &lt;entry&gt;
                         &lt;key&gt;ADDRESS_MAP&lt;/key&gt;
-                        &lt;value&gt;&amp;lt;address-map&amp;gt;&amp;lt;slave name='niosv_g.dm_agent' start='0x0' end='0x10000' datawidth='32' /&amp;gt;&amp;lt;slave name='niosv_g.timer_sw_agent' start='0x11000' end='0x11040' datawidth='32' /&amp;gt;&amp;lt;slave name='intel_vvp_vfr.av_mm_control_agent' start='0x80000' end='0x80400' datawidth='32' /&amp;gt;&amp;lt;slave name='pio_fsync_out.s1' start='0x80400' end='0x80410' datawidth='32' /&amp;gt;&amp;lt;slave name='pio_key.s1' start='0x80410' end='0x80420' datawidth='32' /&amp;gt;&amp;lt;slave name='pio_led.s1' start='0x80420' end='0x80430' datawidth='32' /&amp;gt;&amp;lt;slave name='pio_sw.s1' start='0x80430' end='0x80440' datawidth='32' /&amp;gt;&amp;lt;slave name='sysid_qsys.control_slave' start='0x80440' end='0x80448' datawidth='32' /&amp;gt;&amp;lt;slave name='jtag_uart.avalon_jtag_slave' start='0x80448' end='0x80450' datawidth='32' /&amp;gt;&amp;lt;slave name='terasic_sdcard.avalon_slave' start='0x90000' end='0x91000' datawidth='8' /&amp;gt;&amp;lt;slave name='onchip_memory.s1' start='0x100000' end='0x17FFF8' datawidth='32' /&amp;gt;&amp;lt;slave name='sdram.axi4_slave' start='0x4000000' end='0x8000000' datawidth='64' /&amp;gt;&amp;lt;/address-map&amp;gt;&lt;/value&gt;
+                        &lt;value&gt;&amp;lt;address-map&amp;gt;&amp;lt;slave name='niosv_g.dm_agent' start='0x0' end='0x10000' datawidth='32' /&amp;gt;&amp;lt;slave name='niosv_g.timer_sw_agent' start='0x10000' end='0x10040' datawidth='32' /&amp;gt;&amp;lt;slave name='sys_clk.s1' start='0x10040' end='0x10060' datawidth='16' /&amp;gt;&amp;lt;slave name='pio_key.s1' start='0x80000' end='0x80010' datawidth='32' /&amp;gt;&amp;lt;slave name='pio_led.s1' start='0x80010' end='0x80020' datawidth='32' /&amp;gt;&amp;lt;slave name='pio_sw.s1' start='0x80020' end='0x80030' datawidth='32' /&amp;gt;&amp;lt;slave name='sysid_qsys.control_slave' start='0x80030' end='0x80038' datawidth='32' /&amp;gt;&amp;lt;slave name='jtag_uart.avalon_jtag_slave' start='0x80038' end='0x80040' datawidth='32' /&amp;gt;&amp;lt;slave name='onchip_memory.s1' start='0x100000' end='0x17FFF8' datawidth='32' /&amp;gt;&amp;lt;slave name='sdram.axi4_slave' start='0x4000000' end='0x8000000' datawidth='64' /&amp;gt;&amp;lt;/address-map&amp;gt;&lt;/value&gt;
                     &lt;/entry&gt;
                 &lt;/suppliedSystemInfos&gt;
                 &lt;consumedSystemInfos/&gt;

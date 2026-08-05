@@ -1,0 +1,203 @@
+Fitter Retime Stage Report for golden_top
+Wed Aug  5 20:03:10 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Hyper-Retimer Settings
+  3. Reset Sequence Requirement
+  4. Retiming Limit Summary
+  5. Critical Chain Summary for Transfer from clk_dram_ext to nios_system_Inst|iopll|iopll_outclk2
+  6. Clock Domain nios_system_Inst|iopll|iopll_outclk0 (Meets timing requirements: No further analysis performed.)
+  7. Transfer from nios_system_Inst|iopll|iopll_outclk0 to clk_dram_ext (Meets timing requirements: No further analysis performed.)
+  8. Transfer from nios_system_Inst|iopll|iopll_outclk2 to nios_system_Inst|iopll|iopll_outclk0 (Meets timing requirements: No further analysis performed.)
+  9. Clock Domain altera_reserved_tck (Meets timing requirements: No further analysis performed.)
+ 10. Clock Domain CLOCK2_50 (Meets timing requirements: No further analysis performed.)
+ 11. Transfer from CLOCK2_50 to nios_system_Inst|iopll|iopll_outclk0 (Meets timing requirements: No further analysis performed.)
+ 12. Retime Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++--------------------------------------------------+
+; Hyper-Retimer Settings                           ;
++------------------------+---------+---------------+
+; Option                 ; Setting ; Default Value ;
++------------------------+---------+---------------+
+; Enable Auto-Pipelining ; On      ; On            ;
++------------------------+---------+---------------+
+
+
++-------------------------------------------------------------------------------------+
+; Reset Sequence Requirement                                                          ;
++-------------------------------------------------------+-----------------------------+
+; Clock Name                                            ; Number of additional cycles ;
++-------------------------------------------------------+-----------------------------+
+; CLOCK2_50                                             ; 0                           ;
+; internal_clk                                          ; 0                           ;
+; nios_system_Inst|iopll|iopll|tennm_ph2_iopll|ref_clk0 ; 0                           ;
+; nios_system_Inst|iopll|iopll_n_cnt_clk                ; 0                           ;
+; nios_system_Inst|iopll|iopll_m_cnt_clk                ; 0                           ;
+; nios_system_Inst|iopll|iopll_outclk0                  ; 2                           ;
+; nios_system_Inst|iopll|iopll_outclk1                  ; 0                           ;
+; nios_system_Inst|iopll|iopll_outclk2                  ; 0                           ;
+; clk_dram_ext                                          ; 0                           ;
+; altera_reserved_tck                                   ; 0                           ;
++-------------------------------------------------------+-----------------------------+
+Note: Due to retiming optimizations, a clock domain may require a longer reset sequence to ensure correct functionality.  The table above indicates the minimum number of additional reset sequence cycles needed for each clock domain.
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Retiming Limit Summary                                                                                                                                                                                                                                                                     ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+
+; Clock Transfer                                                                             ; Limiting Reason                                           ; Recommendation                                                                                                                    ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+
+; Transfer from clk_dram_ext to nios_system_Inst|iopll|iopll_outclk2                         ; Insufficient Registers                                    ; See the Fast Forward Timing Closure Recommendations report for step-by-step suggestions for RTL changes and estimated performance ;
+; Clock Domain nios_system_Inst|iopll|iopll_outclk0                                          ; Meets timing requirements: No further analysis performed. ; None                                                                                                                              ;
+; Transfer from nios_system_Inst|iopll|iopll_outclk0 to clk_dram_ext                         ; Meets timing requirements: No further analysis performed. ; None                                                                                                                              ;
+; Transfer from nios_system_Inst|iopll|iopll_outclk2 to nios_system_Inst|iopll|iopll_outclk0 ; Meets timing requirements: No further analysis performed. ; None                                                                                                                              ;
+; Clock Domain altera_reserved_tck                                                           ; Meets timing requirements: No further analysis performed. ; None                                                                                                                              ;
+; Clock Domain CLOCK2_50                                                                     ; Meets timing requirements: No further analysis performed. ; None                                                                                                                              ;
+; Transfer from CLOCK2_50 to nios_system_Inst|iopll|iopll_outclk0                            ; Meets timing requirements: No further analysis performed. ; None                                                                                                                              ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------------+-----------------------------------------------------------------------------------------------------------------------------------+
+
+
+Critical Chain Summary for Transfer from clk_dram_ext to nios_system_Inst|iopll|iopll_outclk2
+===============================================================================
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Recommendations for Critical Chain                                                                                                                                                                                                                      ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Recommendation                                                                                                                                                                                                                                          ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; The critical chain is limited by: Insufficient Registers                                                                                                                                                                                                ;
+;                                                                                                                                                                                                                                                         ;
+; Reduce the delay of 'Long Paths' in the chain                                                                                                                                                                                                           ;
+;   or insert more pipeline stages for 'Long Paths' in the chain                                                                                                                                                                                          ;
+;   or remove retiming restrictions                                                                                                                                                                                                                       ;
+;    Refer to <a href='https://www.intel.com/content/www/us/en/docs/programmable/683353/current/insufficient-registers.html'>Insufficient Registers</a> in the <i>Intel Hyperflex Architecture High-Performance Design Handbook</i> for more information. ;
+;                                                                                                                                                                                                                                                         ;
+; Retiming Restrictions at:                                                                                                                                                                                                                               ;
+;  DRAM_DQ[14]                                                                                                                                                                                                                                            ;
+;                                                                                                                                                                                                                                                         ;
+; Retiming Restrictions at Register #1:                                                                                                                                                                                                                   ;
+;  nios_system_Inst|sdram|sdram|u_core|sample_data_q[14]                                                                                                                                                                                                  ;
+;   Node is a path end-point with two or more different timing requirements                                                                                                                                                                               ;
+;    Timing Relationship #1 was 7438 ps                                                                                                                                                                                                                   ;
+;     From nios_system_Inst|sdram|sdram|u_core|sample_data_q[14]                                                                                                                                                                                          ;
+;    Timing Relationship #2 was 19999 ps                                                                                                                                                                                                                  ;
+;     To nios_system_Inst|sdram|sdram|u_core|sample_data_q[14]                                                                                                                                                                                            ;
+;   Node is a path end-point that belongs to a cross-clock transfer                                                                                                                                                                                       ;
+;    Cross-Clock transfer is found at the node's fanins                                                                                                                                                                                                   ;
+;     From clock: clk_dram_ext                                                                                                                                                                                                                            ;
+;     To clock: nios_system_Inst|iopll|iopll_outclk2                                                                                                                                                                                                      ;
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
++-----------------------------------------------------------------------------------------------------------------------------------------+
+; Critical Chain Details                                                                                                                  ;
++----------------------+-------------------------+-------------+--------------------------------------------------------------------------+
+; Path Info            ; Register                ; Register ID ; Element                                                                  ;
++----------------------+-------------------------+-------------+--------------------------------------------------------------------------+
+; Retiming Restriction ; PIN                     ;             ; DRAM_DQ[14]                                                              ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input|i                                                      ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input|o                                                      ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~hviowr/s414_0_1__hvioc_core_periphery__data_to_core[5] ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HVIOWRRE_X105_Y2_N0_I5460                             ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HVIOWRRE_X121_Y5_N500_I866                            ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HVIOWRRBRE_X121_Y5_N1580_I1284                        ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HVIOWRRBRE_X121_Y5_N1580_I9422                        ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_ALTRHPSBUFINPUT_X121_Y5_N1865_I0                      ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_ALTRHPSBUFOUTPUT_X121_Y5_N1865_I0                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HVIOWRRBRE_X121_Y5_N1580_I5652                        ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HVIOWRRE_X121_Y5_N500_I3886                           ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_REDMUX_X121_Y9_N0_I173                                ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HIO_BUFFER_X121_Y9_N0_I6                              ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_C4_X121_Y9_N0_I6                                      ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_C4_X121_Y13_N0_I6                                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R4_X118_Y17_N0_I1                                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X117_Y17_N0_I7                                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X117_Y17_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R1_X118_Y17_N0_I24                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R2_X119_Y17_N0_I12                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y16_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y15_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y14_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y13_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y12_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y11_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y10_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R1_X120_Y10_N0_I25                                    ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_LOCAL_INTERCONNECT_X119_Y10_N0_I55                    ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_BLOCK_INPUT_MUX_PASSTHROUGH_X119_Y10_N0_I45           ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_LAB_RE_X119_Y10_N0_I44                                ;
+; Long Path (Critical) ;                         ;             ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[14]|d                  ;
+; Retiming Restriction ; ALM Register            ; #1          ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[14]                    ;
++----------------------+-------------------------+-------------+--------------------------------------------------------------------------+
+
+
+
+Clock Domain nios_system_Inst|iopll|iopll_outclk0 (Meets timing requirements: No further analysis performed.)
+===============================================================================
+
+
+Transfer from nios_system_Inst|iopll|iopll_outclk0 to clk_dram_ext (Meets timing requirements: No further analysis performed.)
+===============================================================================
+
+
+Transfer from nios_system_Inst|iopll|iopll_outclk2 to nios_system_Inst|iopll|iopll_outclk0 (Meets timing requirements: No further analysis performed.)
+===============================================================================
+
+
+Clock Domain altera_reserved_tck (Meets timing requirements: No further analysis performed.)
+===============================================================================
+
+
+Clock Domain CLOCK2_50 (Meets timing requirements: No further analysis performed.)
+===============================================================================
+
+
+Transfer from CLOCK2_50 to nios_system_Inst|iopll|iopll_outclk0 (Meets timing requirements: No further analysis performed.)
+===============================================================================
+
+
++-----------------+
+; Retime Messages ;
++-----------------+
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+    Info: Processing started: Wed Aug  5 19:59:06 2026
+    Info: System process ID: 8716
+Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off golden_top -c golden_top
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = golden_top
+Info: Revision = golden_top
+Info (17966): Starting Hyper-Retimer operations.
+Info (18914): The Hyper-Retimer was unable to optimize the design due to retiming restrictions. Run Fast Forward Timing Closure Recommendations to see step-by-step suggestions for design changes and show the estimated performance improvement from making these changes.
+Info (17968): Completed Hyper-Retimer operations.
+Info (18821): Fitter Hyper-Retimer operations ending: elapsed time is 00:00:04
+Info: Adding default timing constraints to JTAG signals.  This will help to achieve basic functionality since no such constraints were provided by the user.
+
+

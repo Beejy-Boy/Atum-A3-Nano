@@ -1,0 +1,112 @@
+
+State Machine - Summary
+
+State Machine - nios_system_Inst|sdram|sdram|u_core|target_state_q
+Name target_state_q.STATE_DELAY target_state_q.STATE_WRITE1 target_state_q.STATE_READ_WAIT target_state_q.STATE_ACTIVATE target_state_q.STATE_PRECHARGE target_state_q.STATE_INIT target_state_q.STATE_READ target_state_q.STATE_WRITE0 target_state_q.STATE_REFRESH target_state_q.STATE_IDLE 
+target_state_q.STATE_IDLE 0 0 0 0 0 0 0 0 0 0 
+target_state_q.STATE_REFRESH 0 0 0 0 0 0 0 0 1 1 
+target_state_q.STATE_WRITE0 0 0 0 0 0 0 0 1 0 1 
+target_state_q.STATE_READ 0 0 0 0 0 0 1 0 0 1 
+target_state_q.STATE_INIT 0 0 0 0 0 1 0 0 0 1 
+target_state_q.STATE_PRECHARGE 0 0 0 0 1 0 0 0 0 1 
+target_state_q.STATE_ACTIVATE 0 0 0 1 0 0 0 0 0 1 
+target_state_q.STATE_READ_WAIT 0 0 1 0 0 0 0 0 0 1 
+target_state_q.STATE_WRITE1 0 1 0 0 0 0 0 0 0 1 
+target_state_q.STATE_DELAY 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - nios_system_Inst|sdram|sdram|u_core|delay_state_q
+Name delay_state_q.STATE_DELAY delay_state_q.STATE_WRITE1 delay_state_q.STATE_READ_WAIT delay_state_q.STATE_ACTIVATE delay_state_q.STATE_PRECHARGE delay_state_q.STATE_INIT delay_state_q.STATE_READ delay_state_q.STATE_WRITE0 delay_state_q.STATE_REFRESH delay_state_q.STATE_IDLE 
+delay_state_q.STATE_IDLE 0 0 0 0 0 0 0 0 0 0 
+delay_state_q.STATE_REFRESH 0 0 0 0 0 0 0 0 1 1 
+delay_state_q.STATE_WRITE0 0 0 0 0 0 0 0 1 0 1 
+delay_state_q.STATE_READ 0 0 0 0 0 0 1 0 0 1 
+delay_state_q.STATE_INIT 0 0 0 0 0 1 0 0 0 1 
+delay_state_q.STATE_PRECHARGE 0 0 0 0 1 0 0 0 0 1 
+delay_state_q.STATE_ACTIVATE 0 0 0 1 0 0 0 0 0 1 
+delay_state_q.STATE_READ_WAIT 0 0 1 0 0 0 0 0 0 1 
+delay_state_q.STATE_WRITE1 0 1 0 0 0 0 0 0 0 1 
+delay_state_q.STATE_DELAY 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - nios_system_Inst|sdram|sdram|u_core|state_q
+Name state_q.STATE_DELAY state_q.STATE_WRITE1 state_q.STATE_READ_WAIT state_q.STATE_ACTIVATE state_q.STATE_PRECHARGE state_q.STATE_IDLE state_q.STATE_READ state_q.STATE_WRITE0 state_q.STATE_REFRESH state_q.STATE_INIT 
+state_q.STATE_INIT 0 0 0 0 0 0 0 0 0 0 
+state_q.STATE_REFRESH 0 0 0 0 0 0 0 0 1 1 
+state_q.STATE_WRITE0 0 0 0 0 0 0 0 1 0 1 
+state_q.STATE_READ 0 0 0 0 0 0 1 0 0 1 
+state_q.STATE_IDLE 0 0 0 0 0 1 0 0 0 1 
+state_q.STATE_PRECHARGE 0 0 0 0 1 0 0 0 0 1 
+state_q.STATE_ACTIVATE 0 0 0 1 0 0 0 0 0 1 
+state_q.STATE_READ_WAIT 0 0 1 0 0 0 0 0 0 1 
+state_q.STATE_WRITE1 0 1 0 0 0 0 0 0 0 1 
+state_q.STATE_DELAY 1 0 0 0 0 0 0 0 0 1 
+
+State Machine - nios_system_Inst|mm_interconnect_0|niosv_g_dm_agent_burst_adapter|altera_merlin_burst_adapter_13_1.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_WR_SUBBURST state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 0 
+state.ST_UNCOMP_TRANS 1 0 1 0 
+state.ST_COMP_TRANS 1 0 0 1 
+state.ST_UNCOMP_WR_SUBBURST 1 1 0 0 
+
+State Machine - nios_system_Inst|mm_interconnect_0|mm_bridge_peripheral_s0_burst_adapter|altera_merlin_burst_adapter_13_1.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_WR_SUBBURST state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 0 
+state.ST_UNCOMP_TRANS 1 0 1 0 
+state.ST_COMP_TRANS 1 0 0 1 
+state.ST_UNCOMP_WR_SUBBURST 1 1 0 0 
+
+State Machine - nios_system_Inst|mm_interconnect_0|onchip_memory_s1_burst_adapter|altera_merlin_burst_adapter_13_1.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_WR_SUBBURST state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 0 
+state.ST_UNCOMP_TRANS 1 0 1 0 
+state.ST_COMP_TRANS 1 0 0 1 
+state.ST_UNCOMP_WR_SUBBURST 1 1 0 0 
+
+State Machine - nios_system_Inst|mm_interconnect_0|sys_clk_s1_burst_adapter|altera_merlin_burst_adapter_13_1.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_WR_SUBBURST state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 0 
+state.ST_UNCOMP_TRANS 1 0 1 0 
+state.ST_COMP_TRANS 1 0 0 1 
+state.ST_UNCOMP_WR_SUBBURST 1 1 0 0 
+
+State Machine - nios_system_Inst|mm_interconnect_0|niosv_g_timer_sw_agent_burst_adapter|altera_merlin_burst_adapter_13_1.burst_adapter|state
+Name state.ST_IDLE state.ST_UNCOMP_WR_SUBBURST state.ST_UNCOMP_TRANS state.ST_COMP_TRANS 
+state.ST_IDLE 0 0 0 0 
+state.ST_UNCOMP_TRANS 1 0 1 0 
+state.ST_COMP_TRANS 1 0 0 1 
+state.ST_UNCOMP_WR_SUBBURST 1 1 0 0 
+
+State Machine - nios_system_Inst|niosv_g|niosv_g|hart|core_inst|gen_dcache_lsu.dcache_lsu_inst|state
+Name state.CMO_EVICT state.AMO_RD_1 state.EVICT_IDLE state.AMO_RD_0 state.EVICT state.UNCACHED state.AMO_OP state.AMO_WR state.CACHE_SCRUB state.CMO_WAIT state.CACHE_CHK state.MISS_FILL state.ST_IDLE 
+state.ST_IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.MISS_FILL 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.CACHE_CHK 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.CMO_WAIT 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.CACHE_SCRUB 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.AMO_WR 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.AMO_OP 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.UNCACHED 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.EVICT 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.AMO_RD_0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.EVICT_IDLE 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.AMO_RD_1 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.CMO_EVICT 1 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - nios_system_Inst|niosv_g|niosv_g|hart|core_inst|gen_cached_instr_fetch.icache_inst|state
+Name state.S_WRITEBACK_TRANSFER state.S_WRITEBACK_REQ state.S_HIT state.S_PREFETCH state.S_FLUSH state.S_FETCH_REQ state.S_FETCH_TRANSFER state.S_INIT 
+state.S_INIT 0 0 0 0 0 0 0 0 
+state.S_FETCH_TRANSFER 0 0 0 0 0 0 1 1 
+state.S_FETCH_REQ 0 0 0 0 0 1 0 1 
+state.S_FLUSH 0 0 0 0 1 0 0 1 
+state.S_PREFETCH 0 0 0 1 0 0 0 1 
+state.S_HIT 0 0 1 0 0 0 0 1 
+state.S_WRITEBACK_REQ 0 1 0 0 0 0 0 1 
+state.S_WRITEBACK_TRANSFER 1 0 0 0 0 0 0 1 
+
+State Machine - nios_system_Inst|niosv_g|niosv_g|dbg_mod|dm_inst|dm_state
+Name dm_state.CMD_EXE dm_state.RESUMING dm_state.EXE_PNDG dm_state.HALTED dm_state.HALTREQ dm_state.IDLE 
+dm_state.IDLE 0 0 0 0 0 0 
+dm_state.HALTREQ 0 0 0 0 1 1 
+dm_state.HALTED 0 0 0 1 0 1 
+dm_state.EXE_PNDG 0 0 1 0 0 1 
+dm_state.RESUMING 0 1 0 0 0 1 
+dm_state.CMD_EXE 1 0 0 0 0 1 

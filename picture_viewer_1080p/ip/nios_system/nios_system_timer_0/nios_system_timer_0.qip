@@ -1,0 +1,45 @@
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_TOOL_VERSION "25.3"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_TOOL_VENDOR_NAME "Altera"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_TOP_LEVEL_COMPONENT_NAME "altera_avalon_timer"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name PRE_COMPILED_MODULE "ON"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name OCS_IP_FILE [file join $::quartus(qip_path) "../nios_system_timer_0.ip"]
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name OCS_IP_TYPE "altera_avalon_timer"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name OCS_IP_VERSION "19.3.5"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name OCS_IP_HASH "sdpxrry"
+set_global_assignment -library "nios_system_timer_0" -name SOPCINFO_FILE [file join $::quartus(qip_path) "nios_system_timer_0.sopcinfo"]
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name SLD_INFO "QSYS_NAME nios_system_timer_0 HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "nios_system_timer_0" -name MISC_FILE [file join $::quartus(qip_path) "nios_system_timer_0.cmp"]
+set_global_assignment -library "nios_system_timer_0" -name SLD_FILE [file join $::quartus(qip_path) "nios_system_timer_0.regmap"]
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_TARGETED_DEVICE_FAMILY "Agilex 3"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_GENERATED_DEVICE_FAMILY "{Agilex 3}"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "nios_system_timer_0" -name MISC_FILE [file join $::quartus(qip_path) "../nios_system_timer_0.ip"]
+
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_NAME "bmlvc19zeXN0ZW1fdGltZXJfMF9hbHRlcmFfYXZhbG9uX3RpbWVyXzE5MzVfc2RweHJyeQ=="
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_DISPLAY_NAME "SW50ZXJ2YWwgVGltZXIgSVA="
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_AUTHOR "QWx0ZXJh"
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_VERSION "MTkuMy41"
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_GROUP "UHJvY2Vzc29ycyBhbmQgUGVyaXBoZXJhbHMvUGVyaXBoZXJhbHM="
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L2ludGVydmFsLXRpbWVyLWNvcmUuaHRtbA=="
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_COMPONENT_DOCUMENTATION_LINK "aHR0cHM6Ly93d3cuaW50ZWwuY29tL2NvbnRlbnQvd3d3L3VzL2VuL2RvY3MvcHJvZ3JhbW1hYmxlLzY4MzEzMC9jdXJyZW50L2ludGVydmFsLXRpbWVyLWNvcmUtcmV2aXNpb24taGlzdG9yeS5odG1s"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_COMPONENT_NAME "bmlvc19zeXN0ZW1fdGltZXJfMA=="
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_COMPONENT_AUTHOR "QWx0ZXJh"
+set_global_assignment -entity "nios_system_timer_0" -library "nios_system_timer_0" -name IP_COMPONENT_VERSION "MS4w"
+
+
+set_global_assignment -library "altera_avalon_timer_1935" -name VERILOG_FILE [file join $::quartus(qip_path) "altera_avalon_timer_1935/synth/nios_system_timer_0_altera_avalon_timer_1935_sdpxrry.v"]
+set_global_assignment -library "nios_system_timer_0" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/nios_system_timer_0.v"]
+
+
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_TOOL_NAME "altera_avalon_timer"
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_TOOL_VERSION "19.3.5"
+set_global_assignment -entity "nios_system_timer_0_altera_avalon_timer_1935_sdpxrry" -library "altera_avalon_timer_1935" -name IP_TOOL_ENV "QsysPrimePro"
+

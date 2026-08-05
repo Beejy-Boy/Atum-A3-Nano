@@ -1,0 +1,138 @@
+IP Upgrade report for golden_top
+Wed Aug  5 19:35:33 2026
+Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. IP Upgrade Summary
+  3. Successfully Upgraded IP Components
+  4. IP Upgrade Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++---------------------------------------------------------------------------+
+; IP Upgrade Summary                                                        ;
++------------------------------+--------------------------------------------+
+; IP Components Upgrade Status ; Passed - Wed Aug  5 19:35:32 2026          ;
+; Quartus Prime Version        ; 25.3.0 Build 109 09/24/2025 SC Pro Edition ;
+; Revision Name                ; golden_top                                 ;
+; Top-level Entity Name        ; golden_top                                 ;
+; Family                       ; Agilex 3                                   ;
++------------------------------+--------------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------+
+; Successfully Upgraded IP Components                                                                                                        ;
++-------------+--------------------------+---------+------------------------------+------------------------------+-----------------+---------+
+; Entity Name ; Component Name           ; Version ; Original Source File         ; Generation File Path         ; New Source File ; Message ;
++-------------+--------------------------+---------+------------------------------+------------------------------+-----------------+---------+
+; sysid_qsys  ; altera_avalon_sysid_qsys ; 20.0.0  ; ip/nios_system/sysid_qsys.ip ; ip/nios_system/sysid_qsys.ip ;                 ;         ;
++-------------+--------------------------+---------+------------------------------+------------------------------+-----------------+---------+
+
+
++---------------------+
+; IP Upgrade Messages ;
++---------------------+
+Info (11902): Backing up file "C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys.ip" to "C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys.BAK.ip"
+Info (20325): ***************************************************************
+Info (20325): Quartus is a registered trademark of Intel Corporation in the
+Info (20325): US and other countries.  Portions of the Quartus Prime software
+Info (20325): code, and other portions of the code included in this download
+Info (20325): or on this DVD, are licensed to Intel Corporation and are the
+Info (20325): copyrighted property of third parties. For license details,
+Info (20325): refer to the End User License Agreement at
+Info (20325): http://fpgasoftware.intel.com/eula.
+Info (20325): ***************************************************************
+Info (20325): 2026.08.05.19:35:20 Info: Starting to upgrade the IP cores in the Platform Designer system
+Info (20325): 2026.08.05.19:35:21 Info: Finished upgrading the ip cores
+Info (20325): ***************************************************************
+Info (20325): Quartus is a registered trademark of Intel Corporation in the
+Info (20325): US and other countries.  Portions of the Quartus Prime software
+Info (20325): code, and other portions of the code included in this download
+Info (20325): or on this DVD, are licensed to Intel Corporation and are the
+Info (20325): copyrighted property of third parties. For license details,
+Info (20325): refer to the End User License Agreement at
+Info (20325): http://fpgasoftware.intel.com/eula.
+Info (20325): ***************************************************************
+Info (20325): 2026.08.05.19:35:30 Info: Saving generation log to C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sysid_qsys_generation.rpt
+Info (20325): 2026.08.05.19:35:30 Info: Generated by version: 25.3 build 109
+Info (20325): 2026.08.05.19:35:30 Info: Starting: Create simulation model
+Info (20325): 2026.08.05.19:35:30 Info: qsys-generate C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\sysid_qsys.ip --simulation=VERILOG --allow-mixed-language-simulation --output-directory=C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\sysid_qsys --family="Agilex 3" --part=A3CZ135BB18AE7S
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys.sysid_qsys: Live Timestamp is turned off. Timestamp is fixed to 0
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys.sysid_qsys: Edit the System ID parameter to provide a unique ID
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys: "Transforming system: sysid_qsys"
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys: "Naming system components in system: sysid_qsys"
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys: "Processing generation queue"
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys: "Generating: sysid_qsys"
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys: "Generating: altera_avalon_sysid_qsys"
+Info (20325): 2026.08.05.19:35:30 Info: sysid_qsys: Done "sysid_qsys" with 2 modules, 2 files
+Warning (20326): 2026.08.05.19:35:30 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.05.19:35:30 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sim/ directory:
+Info (20325): 2026.08.05.19:35:30 Info:     common/modelsim_files.tcl
+Info (20325): 2026.08.05.19:35:30 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sim/ directory:
+Info (20325): 2026.08.05.19:35:30 Info:     common/riviera_files.tcl
+Info (20325): 2026.08.05.19:35:30 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sim/.
+Info (20325): 2026.08.05.19:35:30 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.05.19:35:30 Info: Finished: Create simulation model
+Info (20325): 2026.08.05.19:35:30 Info: Starting: Create simulation script
+Info (20325): 2026.08.05.19:35:30 Info: sim-script-gen --system-file=C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\sysid_qsys.ip --output-directory=C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sim/ --use-relative-paths=true
+Warning (20326): 2026.08.05.19:35:31 Warning: Skipping generation of synopsys/vcs/vcs_setup.sh since VCS 2-step flow is not supported for specified device family. Use VCS-MX or another supported simulator.
+Info (20325): 2026.08.05.19:35:31 Info: Generating the following file(s) for MODELSIM simulator in C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sim/ directory:
+Info (20325): 2026.08.05.19:35:31 Info:     mentor/msim_setup.tcl
+Info (20325): 2026.08.05.19:35:31 Info:     mentor/run_msim_setup.tcl
+Info (20325): 2026.08.05.19:35:31 Info: Generating the following file(s) for RIVIERA simulator in C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sim/ directory:
+Info (20325): 2026.08.05.19:35:31 Info:     aldec/rivierapro_setup.tcl
+Info (20325): 2026.08.05.19:35:31 Info:     aldec/run_rivierapro_setup.tcl
+Info (20325): 2026.08.05.19:35:31 Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sim/.
+Info (20325): 2026.08.05.19:35:31 Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info (20325): 2026.08.05.19:35:31 Info: Finished: Create simulation script
+Info (20325): 2026.08.05.19:35:31 Info: Starting: Create block symbol file (.bsf)
+Info (20325): 2026.08.05.19:35:31 Info: qsys-generate C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\sysid_qsys.ip --block-symbol-file --output-directory=C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\sysid_qsys --family="Agilex 3" --part=A3CZ135BB18AE7S
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys.sysid_qsys: Live Timestamp is turned off. Timestamp is fixed to 0
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys.sysid_qsys: Edit the System ID parameter to provide a unique ID
+Info (20325): 2026.08.05.19:35:32 Info: Finished: Create block symbol file (.bsf)
+Info (20325): 2026.08.05.19:35:32 Info:
+Info (20325): 2026.08.05.19:35:32 Info: Starting: Create HDL design files for synthesis
+Info (20325): 2026.08.05.19:35:32 Info: qsys-generate C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\sysid_qsys.ip --synthesis=VERILOG --output-directory=C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\sysid_qsys --family="Agilex 3" --part=A3CZ135BB18AE7S
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys.sysid_qsys: Live Timestamp is turned off. Timestamp is fixed to 0
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys.sysid_qsys: Edit the System ID parameter to provide a unique ID
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys: "Transforming system: sysid_qsys"
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys: "Naming system components in system: sysid_qsys"
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys: "Processing generation queue"
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys: "Generating: sysid_qsys"
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys: "Generating: altera_avalon_sysid_qsys"
+Info (20325): 2026.08.05.19:35:32 Info: sysid_qsys: Done "sysid_qsys" with 2 modules, 2 files
+Info (20325): 2026.08.05.19:35:32 Info: Finished: Create HDL design files for synthesis
+Info (20325): 2026.08.05.19:35:32 Info: Generation of C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys.ip (sysid_qsys) took 2446 ms
+Info (11131): Completed upgrading IP component altera_avalon_sysid_qsys with file "ip/nios_system/sysid_qsys.ip"
+Info (23030): Evaluation of Tcl script c:/altera_pro/25.3/quartus/common/tcl/internal/ip_regen/ip_regen.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 451 megabytes
+    Info: Processing ended: Wed Aug  5 19:35:33 2026
+    Info: Elapsed time: 00:00:31
+    Info: System process ID: 30412
+
+

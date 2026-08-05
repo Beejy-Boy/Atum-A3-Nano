@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2026.08.05.19:36:55"
+ outputDirectory="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_fr2cv_0/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex 3"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="A3CZ135BB18AE7S"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="7"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="default"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_VID_CLOCK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_VID_CLOCK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_VID_CLOCK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="cv_clk_out" kind="clock" start="1">
+   <property name="associatedDirectClock" value="" />
+   <property name="clockRate" value="0" />
+   <property name="clockRateKnown" value="false" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="cv_clk_out_clk" direction="output" role="clk" width="1" />
+  </interface>
+  <interface name="cv_vid_out" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port
+       name="cv_vid_out_vid_data"
+       direction="output"
+       role="vid_data"
+       width="24" />
+   <port
+       name="cv_vid_out_underflow"
+       direction="output"
+       role="underflow"
+       width="1" />
+   <port
+       name="cv_vid_out_vid_datavalid"
+       direction="output"
+       role="vid_datavalid"
+       width="1" />
+   <port
+       name="cv_vid_out_vid_v_sync"
+       direction="output"
+       role="vid_v_sync"
+       width="1" />
+   <port
+       name="cv_vid_out_vid_h_sync"
+       direction="output"
+       role="vid_h_sync"
+       width="1" />
+   <port name="cv_vid_out_vid_f" direction="output" role="vid_f" width="1" />
+   <port name="cv_vid_out_vid_h" direction="output" role="vid_h" width="1" />
+   <port name="cv_vid_out_vid_v" direction="output" role="vid_v" width="1" />
+  </interface>
+  <interface name="axi4s_fr_vid_in" kind="axi4stream" start="0">
+   <property name="associatedClock" value="vid_clock" />
+   <property name="associatedReset" value="vid_reset" />
+   <property name="optionalAssociatedReset" value="false" />
+   <port
+       name="axi4s_fr_vid_in_tdata"
+       direction="input"
+       role="tdata"
+       width="32" />
+   <port
+       name="axi4s_fr_vid_in_tvalid"
+       direction="input"
+       role="tvalid"
+       width="1" />
+   <port
+       name="axi4s_fr_vid_in_tready"
+       direction="output"
+       role="tready"
+       width="1" />
+   <port name="axi4s_fr_vid_in_tlast" direction="input" role="tlast" width="1" />
+   <port name="axi4s_fr_vid_in_tuser" direction="input" role="tuser" width="4" />
+  </interface>
+  <interface name="vid_clock" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="vid_clock_clk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="vid_reset" kind="reset" start="0">
+   <property name="associatedClock" value="vid_clock" />
+   <property name="synchronousEdges" value="BOTH" />
+   <port name="vid_reset_reset" direction="input" role="reset" width="1" />
+  </interface>
+ </perimeter>
+ <entity
+   kind="nios_system_intel_vvp_fr2cv_0"
+   version="1.0"
+   name="nios_system_intel_vvp_fr2cv_0">
+  <parameter name="AUTO_VID_CLOCK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_VID_CLOCK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_VID_CLOCK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\synth\nios_system_intel_vvp_fr2cv_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\synth\nios_system_intel_vvp_fr2cv_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_fr2cv_0.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/fr2cv/intel_vvp_fr2cv/intel_vvp_fr2cv_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/fr2cv/intel_vvp_fr2cv_core/intel_vvp_fr2cv_core_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: nios_system_intel_vvp_fr2cv_0"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: nios_system_intel_vvp_fr2cv_0_intel_vvp_fr2cv_2440_mevltla"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: intel_vvp_fr2cv_core"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: intel_vvp_reset_sync"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_fr2cv"
+   version="24.4.0"
+   name="nios_system_intel_vvp_fr2cv_0_intel_vvp_fr2cv_2440_mevltla">
+  <parameter name="RUNTIME_CONTROL" value="0" />
+  <parameter name="BPS" value="8" />
+  <parameter name="CVO_USE_VID_STD" value="0" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="CVO_USE_VID_CLK" value="0" />
+  <parameter name="C_OMNI_CAP_IRQ_ENABLE" value="0" />
+  <parameter name="C_OMNI_CAP_VERSION" value="1" />
+  <parameter name="SEPARATE_SLAVE_CLOCK" value="0" />
+  <parameter name="LITE_HV_MODE" value="sync" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="C_OMNI_CAP_ENABLED" value="0" />
+  <parameter name="CVO_USE_FRAME_LOCK" value="0" />
+  <parameter name="LITE_USE_VALID" value="0" />
+  <parameter name="C_OMNI_CAP_IRQ_STATUS" value="0" />
+  <parameter name="CVI_VID_STD_WIDTH" value="1" />
+  <parameter name="CVI_USE_VID_STD" value="0" />
+  <parameter name="CV_STYLE" value="CVO" />
+  <parameter name="CVO_USE_UNDERFLOW" value="1" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="VVP_OCS_ENABLED_INI" value="false" />
+  <parameter name="CVI_EXTRACT_TOTAL_RESOLUTION" value="1" />
+  <parameter name="CVI_USE_VID_HDMI_DUPLICATION" value="0" />
+  <parameter name="C_OMNI_CAP_IRQ" value="255" />
+  <parameter name="CVO_USE_VID_MODE_CHANGE" value="0" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <parameter name="CVI_USE_VID_HD_SDN" value="0" />
+  <parameter name="CVO_VID_STD_WIDTH" value="1" />
+  <parameter name="C_OMNI_CAP_ID_ASSOCIATED" value="0" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="LITE_USE_READY" value="0" />
+  <parameter name="C_OMNI_CAP_TYPE" value="577" />
+  <parameter name="C_OMNI_CAP_TAG" value="0" />
+  <parameter name="C_OMNI_CAP_IRQ_ENABLE_EN" value="0" />
+  <parameter name="C_OMNI_CAP_IRQ_STATUS_EN" value="0" />
+  <parameter name="VIRTUAL_FR_HAS_TREADY" value="1" />
+  <parameter name="C_OMNI_CAP_ID_COMPONENT" value="0" />
+  <parameter name="SLAVE_PROTOCOL" value="Avalon" />
+  <parameter name="C_OMNI_CAP_SIZE" value="0" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_2440\synth\nios_system_intel_vvp_fr2cv_0_intel_vvp_fr2cv_2440_mevltla.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_2440\synth\nios_system_intel_vvp_fr2cv_0_intel_vvp_fr2cv_2440_mevltla.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/fr2cv/intel_vvp_fr2cv/intel_vvp_fr2cv_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/fr2cv/intel_vvp_fr2cv_core/intel_vvp_fr2cv_core_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+  </childSourceFiles>
+  <instantiator instantiator="nios_system_intel_vvp_fr2cv_0" as="intel_vvp_fr2cv_0" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: nios_system_intel_vvp_fr2cv_0_intel_vvp_fr2cv_2440_mevltla"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: intel_vvp_fr2cv_core"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: intel_vvp_reset_sync"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_fr2cv_core"
+   version="24.4.0"
+   name="intel_vvp_fr2cv_core">
+  <parameter name="RUNTIME_CONTROL" value="0" />
+  <parameter name="BPS" value="8" />
+  <parameter name="CVO_USE_VID_STD" value="0" />
+  <parameter name="CV_USE_READY" value="0" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="CVO_USE_VID_CLK" value="0" />
+  <parameter name="SEPARATE_SLAVE_CLOCK" value="0" />
+  <parameter name="LITE_HV_MODE" value="sync" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="CV_HV_MODE" value="both" />
+  <parameter name="CVO_USE_FRAME_LOCK" value="0" />
+  <parameter name="LITE_USE_VALID" value="0" />
+  <parameter name="CVI_VID_STD_WIDTH" value="1" />
+  <parameter name="CVI_USE_VID_STD" value="0" />
+  <parameter name="CV_STYLE" value="CVO" />
+  <parameter name="CVO_USE_UNDERFLOW" value="1" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="CVI_EXTRACT_TOTAL_RESOLUTION" value="1" />
+  <parameter name="STD_WIDTH" value="1" />
+  <parameter name="CV_USE_VALID" value="0" />
+  <parameter name="CVI_USE_VID_HDMI_DUPLICATION" value="0" />
+  <parameter name="CVO_USE_VID_MODE_CHANGE" value="0" />
+  <parameter name="CVI_USE_VID_HD_SDN" value="0" />
+  <parameter name="CVO_VID_STD_WIDTH" value="1" />
+  <parameter name="LITE_USE_READY" value="0" />
+  <parameter name="CVO_BUS_HAS_CV_CLK" value="0" />
+  <parameter name="VIRTUAL_FR_HAS_TREADY" value="1" />
+  <parameter name="SLAVE_PROTOCOL" value="Avalon" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_flop_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_synchronizer_flop.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\src_hdl\intel_vvp_fr2cv_core.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\src_hdl\intel_vvp_fr2cv_core.sdc"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_flop_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_synchronizer_flop.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\intel_vvp_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\src_hdl\intel_vvp_fr2cv_core.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_fr2cv_core_2440\synth\src_hdl\intel_vvp_fr2cv_core.sdc"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/fr2cv/intel_vvp_fr2cv_core/intel_vvp_fr2cv_core_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_fr2cv_0_intel_vvp_fr2cv_2440_mevltla"
+     as="core" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: intel_vvp_fr2cv_core"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_reset_sync"
+   version="24.4.0"
+   name="intel_vvp_reset_sync">
+  <parameter name="SYNC_LEN" value="3" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_reset_sync_2440\synth\src_hdl\intel_vvp_reset_sync.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_fr2cv_0\intel_vvp_reset_sync_2440\synth\src_hdl\intel_vvp_reset_sync.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_fr2cv_0_intel_vvp_fr2cv_2440_mevltla"
+     as="vid_reset_bridge" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_fr2cv_0">"Generating: intel_vvp_reset_sync"</message>
+  </messages>
+ </entity>
+</deploy>

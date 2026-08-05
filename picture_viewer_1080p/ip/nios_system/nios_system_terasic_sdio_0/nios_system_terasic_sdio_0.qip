@@ -1,0 +1,34 @@
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_TOOL_NAME "QsysPrimePro"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_TOOL_VERSION "25.3"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_TOOL_ENV "QsysPrimePro"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_TOOL_VENDOR_NAME "Altera Corporation"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_TOP_LEVEL_COMPONENT_NAME "terasic_sdio"
+set_global_assignment -library "nios_system_terasic_sdio_0" -name SOPCINFO_FILE [file join $::quartus(qip_path) "nios_system_terasic_sdio_0.sopcinfo"]
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name SLD_INFO "QSYS_NAME nios_system_terasic_sdio_0 HAS_SOPCINFO 1 GENERATION_ID 0"
+set_global_assignment -library "nios_system_terasic_sdio_0" -name MISC_FILE [file join $::quartus(qip_path) "nios_system_terasic_sdio_0.cmp"]
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_TARGETED_DEVICE_FAMILY "Agilex 3"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_GENERATED_DEVICE_FAMILY "{Agilex 3}"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_QSYS_MODE "STANDALONE"
+set_global_assignment -name SYNTHESIS_ONLY_QIP ON
+set_global_assignment -library "nios_system_terasic_sdio_0" -name MISC_FILE [file join $::quartus(qip_path) "../nios_system_terasic_sdio_0.ip"]
+
+set_global_assignment -entity "terasic_sdio" -library "terasic_sdio_10" -name IP_COMPONENT_NAME "dGVyYXNpY19zZGlv"
+set_global_assignment -entity "terasic_sdio" -library "terasic_sdio_10" -name IP_COMPONENT_DISPLAY_NAME "dGVyYXNpY19zZGlv"
+set_global_assignment -entity "terasic_sdio" -library "terasic_sdio_10" -name IP_COMPONENT_REPORT_HIERARCHY "Off"
+set_global_assignment -entity "terasic_sdio" -library "terasic_sdio_10" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "terasic_sdio" -library "terasic_sdio_10" -name IP_COMPONENT_VERSION "MS4w"
+set_global_assignment -entity "terasic_sdio" -library "terasic_sdio_10" -name IP_COMPONENT_GROUP "VGVyYXNpYy9zZGlv"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_COMPONENT_NAME "bmlvc19zeXN0ZW1fdGVyYXNpY19zZGlvXzA="
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_COMPONENT_DISPLAY_NAME "c3lzdGVt"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_COMPONENT_REPORT_HIERARCHY "On"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_COMPONENT_INTERNAL "Off"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_COMPONENT_AUTHOR "QWx0ZXJhIENvcnBvcmF0aW9u"
+set_global_assignment -entity "nios_system_terasic_sdio_0" -library "nios_system_terasic_sdio_0" -name IP_COMPONENT_VERSION "MS4w"
+
+
+set_global_assignment -library "terasic_sdio_10" -name VERILOG_FILE [file join $::quartus(qip_path) "terasic_sdio_10/synth/terasic_sdio.v"]
+set_global_assignment -library "terasic_sdio_10" -name VERILOG_FILE [file join $::quartus(qip_path) "terasic_sdio_10/synth/crc16_serial.v"]
+set_global_assignment -library "terasic_sdio_10" -name VERILOG_FILE [file join $::quartus(qip_path) "terasic_sdio_10/synth/crc7_serial.v"]
+set_global_assignment -library "terasic_sdio_10" -name VERILOG_FILE [file join $::quartus(qip_path) "terasic_sdio_10/synth/sdio.v"]
+set_global_assignment -library "nios_system_terasic_sdio_0" -name VERILOG_FILE [file join $::quartus(qip_path) "synth/nios_system_terasic_sdio_0.v"]
+

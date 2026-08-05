@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2026.08.05.19:36:56"
+ outputDirectory="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_cvo_0/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex 3"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="A3CZ135BB18AE7S"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="7"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="default"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_FR_CLOCK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_FR_CLOCK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_FR_CLOCK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_VID_CLOCK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_VID_CLOCK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_VID_CLOCK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="axi4s_vid_in" kind="axi4stream" start="0">
+   <property name="associatedClock" value="vid_clock" />
+   <property name="associatedReset" value="vid_reset" />
+   <property name="optionalAssociatedReset" value="false" />
+   <port name="axi4s_vid_in_tdata" direction="input" role="tdata" width="24" />
+   <port name="axi4s_vid_in_tvalid" direction="input" role="tvalid" width="1" />
+   <port name="axi4s_vid_in_tready" direction="output" role="tready" width="1" />
+   <port name="axi4s_vid_in_tlast" direction="input" role="tlast" width="1" />
+   <port name="axi4s_vid_in_tuser" direction="input" role="tuser" width="3" />
+  </interface>
+  <interface name="axi4s_fr_vid_out" kind="axi4stream" start="1">
+   <property name="associatedClock" value="fr_clock" />
+   <property name="associatedReset" value="fr_reset" />
+   <property name="optionalAssociatedReset" value="false" />
+   <port
+       name="axi4s_fr_vid_out_tdata"
+       direction="output"
+       role="tdata"
+       width="32" />
+   <port
+       name="axi4s_fr_vid_out_tvalid"
+       direction="output"
+       role="tvalid"
+       width="1" />
+   <port
+       name="axi4s_fr_vid_out_tready"
+       direction="input"
+       role="tready"
+       width="1" />
+   <port
+       name="axi4s_fr_vid_out_tlast"
+       direction="output"
+       role="tlast"
+       width="1" />
+   <port
+       name="axi4s_fr_vid_out_tuser"
+       direction="output"
+       role="tuser"
+       width="4" />
+  </interface>
+  <interface name="vid_status" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port
+       name="vid_status_vid_locked"
+       direction="output"
+       role="vid_locked"
+       width="1" />
+   <port
+       name="vid_status_vid_is_full"
+       direction="output"
+       role="vid_is_full"
+       width="1" />
+   <port
+       name="vid_status_vid_stall_error"
+       direction="output"
+       role="vid_stall_error"
+       width="1" />
+   <port
+       name="vid_status_vid_size_mismatch"
+       direction="output"
+       role="vid_size_mismatch"
+       width="1" />
+  </interface>
+  <interface name="frame_start" kind="conduit" start="0">
+   <property name="associatedClock" value="" />
+   <property name="associatedReset" value="" />
+   <property name="prSafe" value="false" />
+   <port name="frame_start_conduit" direction="input" role="conduit" width="1" />
+  </interface>
+  <interface name="fr_clock" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="fr_clock_clk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="fr_reset" kind="reset" start="0">
+   <property name="associatedClock" value="fr_clock" />
+   <property name="synchronousEdges" value="BOTH" />
+   <port name="fr_reset_reset" direction="input" role="reset" width="1" />
+  </interface>
+  <interface name="vid_clock" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="vid_clock_clk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="vid_reset" kind="reset" start="0">
+   <property name="associatedClock" value="vid_clock" />
+   <property name="synchronousEdges" value="BOTH" />
+   <port name="vid_reset_reset" direction="input" role="reset" width="1" />
+  </interface>
+ </perimeter>
+ <entity
+   kind="nios_system_intel_vvp_cvo_0"
+   version="1.0"
+   name="nios_system_intel_vvp_cvo_0">
+  <parameter name="AUTO_FR_CLOCK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_FR_CLOCK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_FR_CLOCK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_VID_CLOCK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_VID_CLOCK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_VID_CLOCK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\synth\nios_system_intel_vvp_cvo_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\synth\nios_system_intel_vvp_cvo_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_cvo_0.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/cvo/intel_vvp_cvo/intel_vvp_cvo_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/cvo/intel_vvp_cvo_core/intel_vvp_cvo_core_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/vtiming/intel_vvp_vtiming_core/intel_vvp_vtiming_core_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: nios_system_intel_vvp_cvo_0"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_cvo_core"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_vtiming_core"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_reset_sync"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_cvo"
+   version="24.5.0"
+   name="nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty">
+  <parameter name="VIRTUAL_LOCK_MODE" value="1" />
+  <parameter name="C_TIM_PULSE0_VSTART" value="0" />
+  <parameter name="C_TIM_PULSE1_VSTART" value="4" />
+  <parameter name="C_TIM_HS_START" value="88" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="C_CVO_DEFAULT_BLACK_0" value="0" />
+  <parameter name="C_CVO_DEFAULT_BLACK_3" value="0" />
+  <parameter name="C_TIM_PULSE1_VEND" value="4" />
+  <parameter name="C_CVO_DEFAULT_BLACK_2" value="0" />
+  <parameter name="C_CVO_DEFAULT_BLACK_1" value="0" />
+  <parameter name="C_DEFAULT_OUT_IS_BLANK" value="0" />
+  <parameter name="C_TIM_PULSE2_VEND" value="9999" />
+  <parameter name="C_TIM_PULSE6_VSTART" value="9999" />
+  <parameter name="C_TIM_PULSE7_VSTART" value="9999" />
+  <parameter name="C_TPG_IS_ASYNC" value="1" />
+  <parameter name="C_TIM_HS_END" value="132" />
+  <parameter name="C_TIM_PULSE5_VSTART" value="9999" />
+  <parameter name="C_VID_DEBUG" value="0" />
+  <parameter name="C_TIM_VTOTAL" value="1125" />
+  <parameter name="C_TIM_PULSE3_VSTART" value="9999" />
+  <parameter name="C_TIM_PULSE2_VSTART" value="9999" />
+  <parameter name="C_TIM_PULSE4_VSTART" value="9999" />
+  <parameter name="C_VSIZE" value="14" />
+  <parameter name="C_BUILD_SOFT_FRAME_LOCK" value="1" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="C_TIM_PULSE1_HSTART" value="0" />
+  <parameter name="C_TIM_PULSE3_HSTART" value="9999" />
+  <parameter name="C_TIM_PULSE5_HSTART" value="9999" />
+  <parameter name="C_TIM_PULSE7_HSTART" value="9999" />
+  <parameter name="C_TIM_F1_START" value="0" />
+  <parameter name="C_TIM_PULSE0_HEND" value="0" />
+  <parameter name="C_TIM_VRESET" value="0" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="C_HSIZE" value="14" />
+  <parameter name="ALIGNED_ONLY" value="0" />
+  <parameter name="C_VID_IS_ASYNC" value="1" />
+  <parameter name="C_TIM_HTOTAL" value="2200" />
+  <parameter name="C_DEFAULT_FRAME_START_MAX_JITTER" value="8" />
+  <parameter name="RUNTIME_CONTROL" value="0" />
+  <parameter name="C_VID_FIFO_DEPTH" value="4096" />
+  <parameter name="C_BUILD_HARD_FRAME_LOCK" value="1" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="C_DEFAULT_ENABLE_SOFT_LOCK" value="0" />
+  <parameter name="C_TIM_F2_START" value="9999" />
+  <parameter name="C_TIM_V2S_VEND" value="9999" />
+  <parameter name="C_DEFAULT_ENABLE_VRR_LINEMODE" value="0" />
+  <parameter name="C_TIM_PULSE0_VEND" value="0" />
+  <parameter name="C_TIM_PULSE4_HSTART" value="9999" />
+  <parameter name="C_TIM_PULSE4_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE6_VEND" value="9999" />
+  <parameter name="C_TIM_PULSE3_VEND" value="9999" />
+  <parameter name="C_TIM_PULSE1_HEND" value="0" />
+  <parameter name="C_TIM_PULSE7_HEND" value="9999" />
+  <parameter name="C_BUILD_VRR" value="1" />
+  <parameter name="C_TIM_PULSE0_HSTART" value="0" />
+  <parameter name="C_TIM_V2B_START" value="9999" />
+  <parameter name="C_TIM_V1S_HSTART" value="88" />
+  <parameter name="C_VID_DIMENSIONS" value="0" />
+  <parameter name="C_TPG_DEBUG" value="0" />
+  <parameter name="C_TIM_PULSE5_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE7_VEND" value="9999" />
+  <parameter name="CPU_CLK_FREQ_HZ" value="100000000" />
+  <parameter name="C_TIM_V2B_END" value="9999" />
+  <parameter name="C_NUM_PULSES" value="0" />
+  <parameter name="C_TIM_V2S_HEND" value="9999" />
+  <parameter name="VID_LIST" value="2" />
+  <parameter name="C_DEFAULT_BLACK_0" value="0" />
+  <parameter name="C_DEFAULT_BLACK_1" value="0" />
+  <parameter name="C_TIM_V2S_VSTART" value="9999" />
+  <parameter name="C_TIM_V1S_VEND" value="5" />
+  <parameter name="C_TPG_DIMENSIONS" value="0" />
+  <parameter name="C_DEFAULT_BLACK_2" value="0" />
+  <parameter name="C_DEFAULT_BLACK_3" value="0" />
+  <parameter name="C_TIM_HRESET" value="0" />
+  <parameter name="C_DEFAULT_ENABLE_FRAME_LOCK" value="1" />
+  <parameter name="C_TIM_PULSE3_HEND" value="9999" />
+  <parameter name="C_TIM_V1B_START" value="1121" />
+  <parameter name="C_TIM_PULSE6_HEND" value="9999" />
+  <parameter name="C_DEFAULT_FRAME_ADJ_WINDOW_LINES" value="3" />
+  <parameter name="SLAVE_PROTOCOL" value="Avalon" />
+  <parameter name="C_TIM_V2S_HSTART" value="9999" />
+  <parameter name="C_TIM_V1S_HEND" value="88" />
+  <parameter name="BPS" value="8" />
+  <parameter name="C_TIM_PULSE2_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE4_VEND" value="9999" />
+  <parameter name="C_TPG_FIFO_DEPTH" value="1024" />
+  <parameter name="SEPARATE_SLAVE_CLOCK" value="1" />
+  <parameter name="C_TIM_PULSE5_VEND" value="9999" />
+  <parameter name="C_TIM_DIMENSIONS" value="0" />
+  <parameter name="C_DEFAULT_ENABLE_VARIABLE_REFRESH_RATE" value="0" />
+  <parameter name="C_TIM_HB_END" value="280" />
+  <parameter name="C_FALL_BACK_INPUT_EN" value="0" />
+  <parameter name="C_TIM_V1B_END" value="41" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="C_DEFAULT_FRAME_ADJ_IGNORE_LINES" value="1" />
+  <parameter name="C_TIM_PULSE2_HSTART" value="9999" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <parameter name="C_TIM_V1S_VSTART" value="0" />
+  <parameter name="C_TIM_PULSE6_HSTART" value="9999" />
+  <parameter name="VIRTUAL_INTERNAL_VTIMING" value="1" />
+  <parameter name="VIRTUAL_FR_HAS_TREADY" value="1" />
+  <parameter name="C_DEFAULT_FRAME_START_PULSE" value="0" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_2450\synth\nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_2450\synth\nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/cvo/intel_vvp_cvo/intel_vvp_cvo_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/cvo/intel_vvp_cvo_core/intel_vvp_cvo_core_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/vtiming/intel_vvp_vtiming_core/intel_vvp_vtiming_core_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+  </childSourceFiles>
+  <instantiator instantiator="nios_system_intel_vvp_cvo_0" as="intel_vvp_cvo_0" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_cvo_core"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_vtiming_core"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_reset_sync"</message>
+  </messages>
+ </entity>
+ <entity kind="intel_vvp_cvo_core" version="24.5.0" name="intel_vvp_cvo_core">
+  <parameter name="C_TPG_DEBUG" value="0" />
+  <parameter name="RUNTIME_CONTROL" value="0" />
+  <parameter name="C_DEFAULT_BLACK_0" value="0" />
+  <parameter name="C_VID_FIFO_DEPTH" value="4096" />
+  <parameter name="C_DEFAULT_BLACK_1" value="0" />
+  <parameter name="BPS" value="8" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="CPU_CLK_FREQ_HZ" value="100000000" />
+  <parameter name="C_TPG_FIFO_DEPTH" value="1024" />
+  <parameter name="SEPARATE_SLAVE_CLOCK" value="1" />
+  <parameter name="C_DEFAULT_BLACK_2" value="0" />
+  <parameter name="C_TPG_DIMENSIONS" value="0" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="C_DEFAULT_BLACK_3" value="0" />
+  <parameter name="C_TPG_IS_ASYNC" value="1" />
+  <parameter name="C_TIM_DIMENSIONS" value="0" />
+  <parameter name="C_VID_DIMENSIONS" value="0" />
+  <parameter name="C_VID_IS_ASYNC" value="1" />
+  <parameter name="C_VID_DEBUG" value="0" />
+  <parameter name="VIRTUAL_FR_HAS_TREADY" value="1" />
+  <parameter name="C_FALL_BACK_INPUT_EN" value="0" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="SLAVE_PROTOCOL" value="Avalon" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_streaming_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_axi_streaming_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_flop_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_synchronizer_flop.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_flop_enable_reset_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_enabled_cdc.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_vid_dimensions.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\src_hdl\intel_vvp_cvo_align.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\src_hdl\intel_vvp_cvo_core.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\src_hdl\intel_vvp_cvo_core.sdc"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_streaming_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_axi_streaming_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_flop_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_synchronizer_flop.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_flop_enable_reset_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_enabled_cdc.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\intel_vvp_vid_dimensions.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\src_hdl\intel_vvp_cvo_align.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\src_hdl\intel_vvp_cvo_core.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_cvo_core_2450\synth\src_hdl\intel_vvp_cvo_core.sdc"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/cvo/intel_vvp_cvo_core/intel_vvp_cvo_core_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty"
+     as="cvo" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_cvo_core"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_vtiming_core"
+   version="24.5.0"
+   name="intel_vvp_vtiming_core">
+  <parameter name="VIRTUAL_LOCK_MODE" value="1" />
+  <parameter name="C_TIM_PULSE5_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE7_VEND" value="9999" />
+  <parameter name="C_TIM_PULSE0_VSTART" value="0" />
+  <parameter name="C_TIM_PULSE1_VSTART" value="4" />
+  <parameter name="C_TIM_HS_START" value="88" />
+  <parameter name="C_TIM_PULSE1_VEND" value="4" />
+  <parameter name="C_USE_BLANKS" value="1" />
+  <parameter name="C_DEFAULT_OUT_IS_BLANK" value="0" />
+  <parameter name="C_TIM_V2B_END" value="9999" />
+  <parameter name="C_CPU_CLK_FREQ_HZ" value="100000000" />
+  <parameter name="C_TIM_PULSE2_VEND" value="9999" />
+  <parameter name="C_TIM_PULSE6_VSTART" value="9999" />
+  <parameter name="C_TIM_PULSE7_VSTART" value="9999" />
+  <parameter name="C_TIM_HS_END" value="132" />
+  <parameter name="C_TIM_PULSE5_VSTART" value="9999" />
+  <parameter name="C_TIM_VTOTAL" value="1125" />
+  <parameter name="C_TIM_PULSE3_VSTART" value="9999" />
+  <parameter name="C_OUTPUT_IS_CV" value="0" />
+  <parameter name="C_NUM_PULSES" value="0" />
+  <parameter name="C_TIM_V2S_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE2_VSTART" value="9999" />
+  <parameter name="C_TIM_PULSE4_VSTART" value="9999" />
+  <parameter name="C_VSIZE" value="14" />
+  <parameter name="VID_LIST" value="0" />
+  <parameter name="C_DEFAULT_BLACK_0" value="0" />
+  <parameter name="C_BUILD_SOFT_FRAME_LOCK" value="1" />
+  <parameter name="C_DEFAULT_BLACK_1" value="0" />
+  <parameter name="C_TIM_V2S_VSTART" value="9999" />
+  <parameter name="C_TIM_V1S_VEND" value="5" />
+  <parameter name="C_DEFAULT_BLACK_2" value="0" />
+  <parameter name="C_DEFAULT_BLACK_3" value="0" />
+  <parameter name="C_TIM_HRESET" value="0" />
+  <parameter name="C_TIM_PULSE1_HSTART" value="0" />
+  <parameter name="C_TIM_PULSE3_HSTART" value="9999" />
+  <parameter name="C_TIM_PULSE5_HSTART" value="9999" />
+  <parameter name="C_TIM_PULSE7_HSTART" value="9999" />
+  <parameter name="C_DEFAULT_ENABLE_FRAME_LOCK" value="1" />
+  <parameter name="C_TIM_F1_START" value="0" />
+  <parameter name="C_TIM_PULSE0_HEND" value="0" />
+  <parameter name="C_TIM_PULSE3_HEND" value="9999" />
+  <parameter name="C_TIM_VRESET" value="0" />
+  <parameter name="C_TIM_V1B_START" value="1121" />
+  <parameter name="C_TIM_PULSE6_HEND" value="9999" />
+  <parameter name="C_HSIZE" value="14" />
+  <parameter name="ALIGNED_ONLY" value="0" />
+  <parameter name="C_DEFAULT_FRAME_ADJ_WINDOW_LINES" value="3" />
+  <parameter name="C_TIM_HTOTAL" value="2200" />
+  <parameter name="SLAVE_PROTOCOL" value="Avalon" />
+  <parameter name="C_DEFAULT_FRAME_START_MAX_JITTER" value="8" />
+  <parameter name="C_TIM_V2S_HSTART" value="9999" />
+  <parameter name="C_TIM_V1S_HEND" value="88" />
+  <parameter name="RUNTIME_CONTROL" value="0" />
+  <parameter name="BPS" value="8" />
+  <parameter name="C_TIM_PULSE2_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE4_VEND" value="9999" />
+  <parameter name="C_BUILD_HARD_FRAME_LOCK" value="1" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="C_DEFAULT_ENABLE_SOFT_LOCK" value="0" />
+  <parameter name="C_TIM_PULSE5_VEND" value="9999" />
+  <parameter name="C_DEFAULT_ENABLE_VARIABLE_REFRESH_RATE" value="0" />
+  <parameter name="C_TIM_F2_START" value="9999" />
+  <parameter name="C_TIM_HB_END" value="280" />
+  <parameter name="C_TIM_V2S_VEND" value="9999" />
+  <parameter name="C_TIM_V1B_END" value="41" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="C_DEFAULT_ENABLE_VRR_LINEMODE" value="0" />
+  <parameter name="C_TIM_PULSE0_VEND" value="0" />
+  <parameter name="C_DEFAULT_FRAME_ADJ_IGNORE_LINES" value="1" />
+  <parameter name="VIRTUAL_CV_HV_MODE" value="0" />
+  <parameter name="C_TIM_PULSE4_HSTART" value="9999" />
+  <parameter name="C_TIM_PULSE4_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE6_VEND" value="9999" />
+  <parameter name="C_TIM_PULSE3_VEND" value="9999" />
+  <parameter name="C_TIM_PULSE1_HEND" value="0" />
+  <parameter name="C_TIM_PULSE7_HEND" value="9999" />
+  <parameter name="C_TIM_PULSE2_HSTART" value="9999" />
+  <parameter name="C_BUILD_VRR" value="1" />
+  <parameter name="C_TIM_V1S_VSTART" value="0" />
+  <parameter name="C_TIM_PULSE6_HSTART" value="9999" />
+  <parameter name="C_TIM_PULSE0_HSTART" value="0" />
+  <parameter name="C_TIM_V2B_START" value="9999" />
+  <parameter name="C_TIM_V1S_HSTART" value="88" />
+  <parameter name="VIRTUAL_FR_HAS_TREADY" value="1" />
+  <parameter name="C_DEFAULT_FRAME_START_PULSE" value="0" />
+  <parameter name="C_USE_SYNCS" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_flop_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_synchronizer_flop.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_flop_enable_reset_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_enabled_cdc.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_gen.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_gen_aligned.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_cpu.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_core.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_core.sdc"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_flop_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_synchronizer_flop.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_flop_enable_reset_primitive.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\intel_vvp_enabled_cdc.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_gen.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_gen_aligned.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_cpu.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_core.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_vtiming_core_2450\synth\src_hdl\intel_vvp_vtiming_core.sdc"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/cvg/vtiming/intel_vvp_vtiming_core/intel_vvp_vtiming_core_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty"
+     as="vTimingCore" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_vtiming_core"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_reset_sync"
+   version="24.4.0"
+   name="intel_vvp_reset_sync">
+  <parameter name="SYNC_LEN" value="3" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_reset_sync_2440\synth\src_hdl\intel_vvp_reset_sync.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_cvo_0\intel_vvp_reset_sync_2440\synth\src_hdl\intel_vvp_reset_sync.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_cvo_0_intel_vvp_cvo_2450_m6wvrty"
+     as="axi4s_fr_reset_bridge,axi4s_vid_in_reset_bridge" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_cvo_0">"Generating: intel_vvp_reset_sync"</message>
+  </messages>
+ </entity>
+</deploy>

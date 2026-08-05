@@ -1,0 +1,118 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Setup 'nios_system_Inst|iopll|iopll_outclk2'
+Slack : -0.339
+TNS   : -1.316
+Corner: Slow fix6a 0C Model
+
+Type  : Setup 'nios_system_Inst|iopll|iopll_outclk0'
+Slack : 2.740
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Setup 'clk_dram_ext'
+Slack : 3.184
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Setup 'CLOCK2_50'
+Slack : 19.466
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Hold 'nios_system_Inst|iopll|iopll_outclk2'
+Slack : -0.011
+TNS   : -0.018
+Corner: Fast fix6 0C Model
+
+Type  : Hold 'clk_dram_ext'
+Slack : 0.016
+TNS   : 0.000
+Corner: Slow fix6 100C Model
+
+Type  : Hold 'nios_system_Inst|iopll|iopll_outclk0'
+Slack : 0.027
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Hold 'CLOCK2_50'
+Slack : 0.105
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Recovery 'nios_system_Inst|iopll|iopll_outclk0'
+Slack : 8.547
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Removal 'nios_system_Inst|iopll|iopll_outclk0'
+Slack : 0.160
+TNS   : 0.000
+Corner: Fast fix6 0C Model
+
+Type  : Minimum Pulse Width 'internal_clk'
+Slack : 2.398
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Minimum Pulse Width 'clk_dram_ext'
+Slack : 5.045
+TNS   : 0.000
+Corner: Slow fix6 100C Model
+
+Type  : Minimum Pulse Width 'nios_system_Inst|iopll|iopll_outclk1'
+Slack : 5.085
+TNS   : 0.000
+Corner: Slow fix6 100C Model
+
+Type  : Minimum Pulse Width 'nios_system_Inst|iopll|iopll_outclk0'
+Slack : 5.474
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Minimum Pulse Width 'nios_system_Inst|iopll|iopll_outclk2'
+Slack : 5.493
+TNS   : 0.000
+Corner: Slow fix6a 0C Model
+
+Type  : Minimum Pulse Width 'nios_system_Inst|iopll|iopll|tennm_ph2_iopll|ref_clk0'
+Slack : 7.822
+TNS   : 0.000
+Corner: Slow fix6 100C Model
+
+Type  : Minimum Pulse Width 'CLOCK2_50'
+Slack : 8.562
+TNS   : 0.000
+Corner: Slow fix6 100C Model
+
+Type  : Minimum Pulse Width 'nios_system_Inst|iopll|iopll_m_cnt_clk'
+Slack : 9.825
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Minimum Pulse Width 'nios_system_Inst|iopll|iopll_n_cnt_clk'
+Slack : 9.905
+TNS   : 0.000
+Corner: Slow fix6 0C Model
+
+Type  : Net Delay 'set_net_delay'
+Slack : 9.086
+
+Type  : Net Delay 'set_net_delay'
+Slack : 9.191
+
+Type  : Net Delay 'set_net_delay'
+Slack : 9.222
+
+Type  : Net Delay 'set_net_delay'
+Slack : Invalid clock
+
+Type  : Net Delay 'set_net_delay'
+Slack : Invalid clock
+
+Type  : Net Delay 'set_net_delay'
+Slack : Invalid clock
+
+------------------------------------------------------------

@@ -1,0 +1,20 @@
+22 serialization::archive 20 0 1 0 0 20 0 0 0 29 agilex_reset_release.sopcinfo 0 0 10 text_model 0 0 0 1 1 
+ 22 alt_sld_fab_0.sopcinfo 10 text_model 0 1 1 
+ 17 clock_in.sopcinfo 10 text_model 0 1 1 
+ 24 core_sdram_axi4.sopcinfo 10 text_model 0 1 1 
+ 14 iopll.sopcinfo 10 text_model 0 1 1 
+ 18 jtag_uart.sopcinfo 10 text_model 0 1 1 
+ 29 mm_bridge_peripheral.sopcinfo 10 text_model 0 1 1 
+ 20 nios_system.sopcinfo 10 text_model 0 1 1 
+ 35 nios_system_clock_bridge_0.sopcinfo 10 text_model 0 1 1 
+ 28 nios_system_timer_0.sopcinfo 10 text_model 0 1 1 
+ 16 niosv_g.sopcinfo 10 text_model 0 1 1 
+ 22 onchip_memory.sopcinfo 10 text_model 0 1 1 
+ 16 pio_key.sopcinfo 10 text_model 0 1 1 
+ 16 pio_led.sopcinfo 10 text_model 0 1 1 
+ 15 pio_sw.sopcinfo 10 text_model 0 1 1 
+ 21 reset_bridge.sopcinfo 10 text_model 0 1 1 
+ 17 reset_in.sopcinfo 10 text_model 0 1 1 
+ 22 reset_release.sopcinfo 10 text_model 0 1 1 
+ 19 sysid_qsys.sopcinfo 10 text_model 0 1 1 
+ 16 vga_pll.sopcinfo 10 text_model 0 1 1 

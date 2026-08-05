@@ -1,0 +1,1403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2026.08.05.19:36:56"
+ outputDirectory="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_scaler_1/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex 3"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="A3CZ135BB18AE7S"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="7"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="default"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_MAIN_CLOCK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_MAIN_CLOCK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_MAIN_CLOCK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="main_clock" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="main_clock_clk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="main_reset" kind="reset" start="0">
+   <property name="associatedClock" value="main_clock" />
+   <property name="synchronousEdges" value="BOTH" />
+   <port name="main_reset_reset" direction="input" role="reset" width="1" />
+  </interface>
+  <interface name="axi4s_vid_in" kind="axi4stream" start="0">
+   <property name="associatedClock" value="main_clock" />
+   <property name="associatedReset" value="main_reset" />
+   <property name="optionalAssociatedReset" value="false" />
+   <port name="axi4s_vid_in_tdata" direction="input" role="tdata" width="24" />
+   <port name="axi4s_vid_in_tvalid" direction="input" role="tvalid" width="1" />
+   <port name="axi4s_vid_in_tready" direction="output" role="tready" width="1" />
+   <port name="axi4s_vid_in_tlast" direction="input" role="tlast" width="1" />
+   <port name="axi4s_vid_in_tuser" direction="input" role="tuser" width="3" />
+  </interface>
+  <interface name="axi4s_vid_out" kind="axi4stream" start="1">
+   <property name="associatedClock" value="main_clock" />
+   <property name="associatedReset" value="main_reset" />
+   <property name="optionalAssociatedReset" value="false" />
+   <port name="axi4s_vid_out_tdata" direction="output" role="tdata" width="24" />
+   <port
+       name="axi4s_vid_out_tvalid"
+       direction="output"
+       role="tvalid"
+       width="1" />
+   <port name="axi4s_vid_out_tready" direction="input" role="tready" width="1" />
+   <port name="axi4s_vid_out_tlast" direction="output" role="tlast" width="1" />
+   <port name="axi4s_vid_out_tuser" direction="output" role="tuser" width="3" />
+  </interface>
+ </perimeter>
+ <entity
+   kind="nios_system_intel_vvp_scaler_1"
+   version="1.0"
+   name="nios_system_intel_vvp_scaler_1">
+  <parameter name="AUTO_MAIN_CLOCK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="AUTO_MAIN_CLOCK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_MAIN_CLOCK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\synth\nios_system_intel_vvp_scaler_1.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\synth\nios_system_intel_vvp_scaler_1.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_intel_vvp_scaler_1.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_scaler/intel_vvp_scaler_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/in_out_bridges/intel_vvp_input_interface_bridge/intel_vvp_input_interface_bridge_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/in_out_bridges/intel_vvp_output_interface_bridge/intel_vvp_output_interface_bridge_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/line_buffer/intel_vvp_line_buffer/intel_vvp_line_buffer_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_vert_scaler_scheduler/intel_vvp_vert_scaler_scheduler_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_vert_scaler_algo_comp/intel_vvp_vert_scaler_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/java_helpers/scaler_coeff_helper.jar" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/round_sat/intel_vvp_round_sat_algo_comp/intel_vvp_round_sat_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_scaler/intel_vvp_scaler_h_macro_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_bridge/intel_vvp_reset_bridge_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_cmd/intel_vvp_horiz_scaler_cmd_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_algo_comp/intel_vvp_horiz_scaler_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/java_helpers/scaler_coeff_helper.jar" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_reset_sync"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_input_interface_bridge"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_output_interface_bridge"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_line_buffer"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_vert_scaler_scheduler"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_vert_scaler_algo_comp_2460_5e7hsha"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_round_sat_algo_comp"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_reset_bridge"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_horiz_scaler_cmd"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_horiz_scaler_algo_comp_2460_7xwqn7i"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_scaler"
+   version="24.6.0"
+   name="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi">
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="V_PRES_FRAC_BITS" value="0" />
+  <parameter name="H_COEFF_SIGNED" value="1" />
+  <parameter name="ENABLE_H" value="1" />
+  <parameter name="C_OMNI_CAP_ENABLED" value="0" />
+  <parameter name="C_OMNI_CAP_IRQ_STATUS" value="0" />
+  <parameter name="H_COEFF_FUNCTION" value="LANCZOS_2" />
+  <parameter
+     name="H_INIT_FILE"
+     value="&lt;enter file name (including full path)&gt;" />
+  <parameter name="P_UPDATE_CMD_SUPPORTED" value="0" />
+  <parameter name="P_CORE_CTRL_ID" value="0" />
+  <parameter name="ENABLE_V" value="1" />
+  <parameter name="VVP_OCS_ENABLED_INI" value="false" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="HALF_RATE_420" value="0" />
+  <parameter name="PIPELINE_READY" value="1" />
+  <parameter name="ENABLE_444" value="1" />
+  <parameter name="ENABLE_420_MIRROR" value="0" />
+  <parameter name="H_COEFF_INT_BITS" value="1" />
+  <parameter name="MAX_IN_WIDTH" value="1280" />
+  <parameter
+     name="V_INIT_FILE"
+     value="&lt;enter file name (including full path)&gt;" />
+  <parameter name="RUNTIME_LOAD" value="1" />
+  <parameter name="NO_BLANKING" value="0" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="H_COEFF_FRAC_BITS" value="6" />
+  <parameter name="C_OMNI_CAP_TAG" value="0" />
+  <parameter name="C_OMNI_CAP_ID_COMPONENT" value="0" />
+  <parameter name="SLAVE_PROTOCOL" value="Avalon" />
+  <parameter name="C_OMNI_CAP_SIZE" value="0" />
+  <parameter name="RUNTIME_CONTROL" value="0" />
+  <parameter name="MAX_OUT_WIDTH" value="1920" />
+  <parameter name="BPS" value="8" />
+  <parameter name="V_COEFF_FUNCTION" value="LANCZOS_2" />
+  <parameter name="ALGORITHM" value="BILINEAR" />
+  <parameter name="C_OMNI_CAP_IRQ_ENABLE" value="0" />
+  <parameter name="ENABLE_DEBUG" value="0" />
+  <parameter name="C_OMNI_CAP_VERSION" value="1" />
+  <parameter name="SEPARATE_SLAVE_CLOCK" value="0" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="V_PHASES" value="16" />
+  <parameter name="MEM_INIT" value="0" />
+  <parameter name="V_COEFF_FRAC_BITS" value="6" />
+  <parameter name="EDGE_MIRROR" value="REPLICATE" />
+  <parameter name="EXTERNAL_MODE" value="0" />
+  <parameter name="V_TAPS" value="4" />
+  <parameter name="V_BANKS" value="1" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="ENABLE_420" value="0" />
+  <parameter name="V_PARTIAL_SCALING" value="0" />
+  <parameter name="OUTPUT_HEIGHT" value="1080" />
+  <parameter name="H_PARTIAL_SCALING" value="0" />
+  <parameter name="C_OMNI_CAP_IRQ" value="255" />
+  <parameter name="ENABLE_422" value="0" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <parameter name="C_OMNI_CAP_ID_ASSOCIATED" value="0" />
+  <parameter name="H_PHASES" value="16" />
+  <parameter name="V_COEFF_SIGNED" value="1" />
+  <parameter name="C_OMNI_CAP_TYPE" value="564" />
+  <parameter name="C_OMNI_CAP_IRQ_ENABLE_EN" value="0" />
+  <parameter name="H_TAPS" value="4" />
+  <parameter name="C_OMNI_CAP_IRQ_STATUS_EN" value="0" />
+  <parameter name="V_COEFF_INT_BITS" value="1" />
+  <parameter name="H_BANKS" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_scaler_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_scaler_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_scaler/intel_vvp_scaler_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/in_out_bridges/intel_vvp_input_interface_bridge/intel_vvp_input_interface_bridge_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/in_out_bridges/intel_vvp_output_interface_bridge/intel_vvp_output_interface_bridge_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/line_buffer/intel_vvp_line_buffer/intel_vvp_line_buffer_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_vert_scaler_scheduler/intel_vvp_vert_scaler_scheduler_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_vert_scaler_algo_comp/intel_vvp_vert_scaler_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/java_helpers/scaler_coeff_helper.jar" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/round_sat/intel_vvp_round_sat_algo_comp/intel_vvp_round_sat_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_scaler/intel_vvp_scaler_h_macro_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_bridge/intel_vvp_reset_bridge_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_cmd/intel_vvp_horiz_scaler_cmd_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_algo_comp/intel_vvp_horiz_scaler_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/java_helpers/scaler_coeff_helper.jar" />
+  </childSourceFiles>
+  <instantiator instantiator="nios_system_intel_vvp_scaler_1" as="intel_vvp_scaler_1" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_reset_sync"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_input_interface_bridge"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_output_interface_bridge"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_line_buffer"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_vert_scaler_scheduler"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_vert_scaler_algo_comp_2460_5e7hsha"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_round_sat_algo_comp"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_reset_bridge"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_horiz_scaler_cmd"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_horiz_scaler_algo_comp_2460_7xwqn7i"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_reset_sync"
+   version="24.4.0"
+   name="intel_vvp_reset_sync">
+  <parameter name="SYNC_LEN" value="3" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_reset_sync_2440\synth\src_hdl\intel_vvp_reset_sync.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_reset_sync_2440\synth\src_hdl\intel_vvp_reset_sync.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_sync/intel_vvp_reset_sync_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="main_rst_bridge" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_reset_sync"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_input_interface_bridge"
+   version="24.4.0"
+   name="intel_vvp_input_interface_bridge">
+  <parameter name="BPS" value="8" />
+  <parameter name="EXTERNAL_MODE" value="0" />
+  <parameter name="PIPELINE_READY" value="1" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\src_hdl\intel_vvp_input_interface_bridge.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_input_interface_bridge_2440\synth\src_hdl\intel_vvp_input_interface_bridge.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/in_out_bridges/intel_vvp_input_interface_bridge/intel_vvp_input_interface_bridge_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="in_bridge" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_input_interface_bridge"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_output_interface_bridge"
+   version="24.4.0"
+   name="intel_vvp_output_interface_bridge">
+  <parameter name="BPS" value="8" />
+  <parameter name="EXTERNAL_MODE" value="0" />
+  <parameter name="PIPELINE_READY" value="1" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\src_hdl\intel_vvp_output_interface_bridge.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_output_interface_bridge_2440\synth\src_hdl\intel_vvp_output_interface_bridge.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/in_out_bridges/intel_vvp_output_interface_bridge/intel_vvp_output_interface_bridge_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="out_bridge" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_output_interface_bridge"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_line_buffer"
+   version="24.4.0"
+   name="intel_vvp_line_buffer">
+  <parameter name="ENABLE_RESEND" value="1" />
+  <parameter name="BPS" value="8" />
+  <parameter name="MAX_WIDTH" value="2048" />
+  <parameter name="ENABLE_RESPONSE" value="0" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="PIPELINE_READY" value="1" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="NUM_LINES" value="2" />
+  <parameter name="CMD_COMPATIBILITY" value="0" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_utility_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_no_resend.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_resend.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_ram.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_cmd_mngr.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_utility_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_no_resend.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_resend.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_ram.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer_cmd_mngr.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_line_buffer_2440\synth\src_hdl\intel_vvp_line_buffer.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/line_buffer/intel_vvp_line_buffer/intel_vvp_line_buffer_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="line_buffer" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_line_buffer"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_vert_scaler_scheduler"
+   version="24.6.0"
+   name="intel_vvp_vert_scaler_scheduler">
+  <parameter name="MAX_OUT_WIDTH" value="1920" />
+  <parameter name="RUNTIME_CONTROL" value="0" />
+  <parameter name="SLAVE_ADDRESS_WIDTH" value="6" />
+  <parameter name="ENABLE_DEBUG" value="0" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="V_PHASES" value="64" />
+  <parameter name="EXTERNAL_MODE" value="0" />
+  <parameter name="P_UPDATE_CMD_SUPPORTED" value="0" />
+  <parameter name="P_CORE_CTRL_ID" value="0" />
+  <parameter name="ENABLE_V_CORE" value="1" />
+  <parameter name="V_TAPS" value="2" />
+  <parameter name="V_BANKS" value="1" />
+  <parameter name="ENABLE_420" value="0" />
+  <parameter name="V_PARTIAL_SCALING" value="0" />
+  <parameter name="OUTPUT_HEIGHT" value="1080" />
+  <parameter name="H_PARTIAL_SCALING" value="0" />
+  <parameter name="PIPELINE_READY" value="0" />
+  <parameter name="ENABLE_H_CORE" value="1" />
+  <parameter name="ENABLE_444" value="1" />
+  <parameter name="ENABLE_422" value="0" />
+  <parameter name="ENABLE_420_MIRROR" value="0" />
+  <parameter name="MAX_IN_WIDTH" value="1280" />
+  <parameter name="NO_BLANKING" value="0" />
+  <parameter name="H_TAPS" value="2" />
+  <parameter name="H_BANKS" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_utility_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_pipelined_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_common_slave_interface.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_serial_divider.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_ext_ctrl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_int_ctrl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_ctrl_out.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_main.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_init.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler.ocp"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_utility_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_pipelined_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_common_slave_interface.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\intel_vvp_serial_divider.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_ext_ctrl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_int_ctrl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_ctrl_out.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_main.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler_init.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_scheduler_2460\synth\src_hdl\intel_vvp_vert_scaler_scheduler.ocp"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_vert_scaler_scheduler/intel_vvp_vert_scaler_scheduler_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="scheduler" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_vert_scaler_scheduler"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_vert_scaler_algo_comp"
+   version="24.6.0"
+   name="nios_system_intel_vvp_scaler_1_intel_vvp_vert_scaler_algo_comp_2460_5e7hsha">
+  <parameter name="ENABLE_420" value="0" />
+  <parameter name="BPS" value="8" />
+  <parameter name="NUM_BANKS" value="1" />
+  <parameter name="ALGORITHM" value="BILINEAR" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="PIPELINE_READY" value="1" />
+  <parameter name="COEFF_FUNCTION" value="LANCZOS_2" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="NUM_PHASES" value="16" />
+  <parameter name="COEFF_INT_BITS" value="1" />
+  <parameter name="RUNTIME_LOAD" value="0" />
+  <parameter name="MEM_INIT" value="0" />
+  <parameter name="NO_BLANKING" value="0" />
+  <parameter name="EDGE_MIRROR" value="0" />
+  <parameter
+     name="INIT_FILE"
+     value="&lt;enter file name (including full path)&gt;" />
+  <parameter name="COEFF_FRAC_BITS" value="6" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="NUM_TAPS" value="4" />
+  <parameter name="COEFF_SIGNED" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_add_tree.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_mult.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_2_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_3_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_4_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_pipelined_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_edge_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_mirror.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp_bl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp_coeff.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp_meminit.qip"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp.ocp"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_vert_scaler_algo_comp_2460_5e7hsha.v"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_add_tree.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_mult.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_2_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_3_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_4_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_pipelined_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_edge_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_mirror.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp_bl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp_coeff.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp_meminit.qip"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_vert_scaler_algo_comp.ocp"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_vert_scaler_algo_comp_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_vert_scaler_algo_comp_2460_5e7hsha.v"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_vert_scaler_algo_comp/intel_vvp_vert_scaler_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/java_helpers/scaler_coeff_helper.jar" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="v_algo_comp" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_vert_scaler_algo_comp_2460_5e7hsha"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_round_sat_algo_comp"
+   version="24.6.0"
+   name="intel_vvp_round_sat_algo_comp">
+  <parameter name="BPS_IN" value="16" />
+  <parameter name="UNSIGNED_INPUT" value="1" />
+  <parameter name="PRESERVE_BITS" value="0" />
+  <parameter name="BPS_OUT" value="9" />
+  <parameter name="PIPELINE_READY" value="0" />
+  <parameter name="DO_ROUNDING" value="1" />
+  <parameter name="FRAC_BITS_IN" value="6" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="UNSIGNED_OUTPUT" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_round_sat.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\src_hdl\intel_vvp_round_sat_algo_comp.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_round_sat.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_round_sat_algo_comp_2460\synth\src_hdl\intel_vvp_round_sat_algo_comp.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/round_sat/intel_vvp_round_sat_algo_comp/intel_vvp_round_sat_algo_comp_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="v_round_sat" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_round_sat_algo_comp"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_scaler_h_macro"
+   version="24.6.0"
+   name="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq">
+  <parameter name="FIFO_DEPTH" value="2048" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="ALGORITHM" value="BILINEAR" />
+  <parameter name="H_COEFF_SIGNED" value="1" />
+  <parameter name="ENABLE_H" value="1" />
+  <parameter name="FRAC_BITS_IN" value="0" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="MEM_INIT" value="0" />
+  <parameter name="H_COEFF_FUNCTION" value="LANCZOS_2" />
+  <parameter name="EDGE_MIRROR" value="0" />
+  <parameter name="SCALER_MAX_WIDTH" value="2047" />
+  <parameter
+     name="H_INIT_FILE"
+     value="&lt;enter file name (including full path)&gt;" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="ENABLE_420" value="0" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="HALF_RATE_420" value="0" />
+  <parameter name="BPS_OUT" value="8" />
+  <parameter name="H_PARTIAL_SCALING" value="0" />
+  <parameter name="PIPELINE_READY" value="1" />
+  <parameter name="ENABLE_444" value="1" />
+  <parameter name="ENABLE_422" value="0" />
+  <parameter name="H_COEFF_INT_BITS" value="1" />
+  <parameter name="SIGNED_IN" value="0" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <parameter name="RUNTIME_LOAD" value="0" />
+  <parameter name="BPS_IN" value="9" />
+  <parameter name="H_PHASES" value="16" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="H_COEFF_FRAC_BITS" value="6" />
+  <parameter name="H_TAPS" value="4" />
+  <parameter name="H_BANKS" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_scaler_h_macro_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_scaler_h_macro_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_scaler/intel_vvp_scaler_h_macro_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_bridge/intel_vvp_reset_bridge_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_cmd/intel_vvp_horiz_scaler_cmd_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_algo_comp/intel_vvp_horiz_scaler_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/java_helpers/scaler_coeff_helper.jar" />
+  </childSourceFiles>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_2460_c2ymjxi"
+     as="h_algo_comp" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_reset_bridge"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_horiz_scaler_cmd"</message>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_horiz_scaler_algo_comp_2460_7xwqn7i"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_reset_bridge"
+   version="24.4.0"
+   name="intel_vvp_reset_bridge">
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_reset_bridge_2440\synth\src_hdl\intel_vvp_reset_bridge.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_reset_bridge_2440\synth\src_hdl\intel_vvp_reset_bridge.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/components/resets/intel_vvp_reset_bridge/intel_vvp_reset_bridge_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq"
+     as="main_rst_bridge" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_reset_bridge"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_horiz_scaler_cmd"
+   version="24.6.0"
+   name="intel_vvp_horiz_scaler_cmd">
+  <parameter name="ENABLE_420" value="0" />
+  <parameter name="HALF_RATE_420" value="0" />
+  <parameter name="ENABLE_444" value="1" />
+  <parameter name="ENABLE_422" value="0" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_vvp_utility_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\src_hdl\intel_vvp_horiz_scaler_cmd.sv"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_vvp_utility_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_cmd_2460\synth\src_hdl\intel_vvp_horiz_scaler_cmd.sv"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_cmd/intel_vvp_horiz_scaler_cmd_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq"
+     as="in_cmd" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: intel_vvp_horiz_scaler_cmd"</message>
+  </messages>
+ </entity>
+ <entity
+   kind="intel_vvp_horiz_scaler_algo_comp"
+   version="24.6.0"
+   name="nios_system_intel_vvp_scaler_1_intel_vvp_horiz_scaler_algo_comp_2460_7xwqn7i">
+  <parameter name="NUM_BANKS" value="1" />
+  <parameter name="ALGORITHM" value="BILINEAR" />
+  <parameter name="DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="BPS_OUT" value="8" />
+  <parameter name="PIPELINE_READY" value="1" />
+  <parameter name="PARTIAL_IMAGE_SCALING" value="0" />
+  <parameter name="COEFF_FUNCTION" value="LANCZOS_2" />
+  <parameter name="FRAC_BITS_IN" value="0" />
+  <parameter name="PIXELS_IN_PARALLEL" value="1" />
+  <parameter name="NUM_PHASES" value="16" />
+  <parameter name="SIGNED_IN" value="0" />
+  <parameter name="COEFF_INT_BITS" value="1" />
+  <parameter name="RUNTIME_LOAD" value="0" />
+  <parameter name="MEM_INIT" value="0" />
+  <parameter name="BPS_IN" value="9" />
+  <parameter name="EDGE_MIRROR" value="0" />
+  <parameter
+     name="INIT_FILE"
+     value="&lt;enter file name (including full path)&gt;" />
+  <parameter name="SCALER_MAX_WIDTH" value="2047" />
+  <parameter name="COEFF_FRAC_BITS" value="6" />
+  <parameter name="NUMBER_OF_COLOR_PLANES" value="3" />
+  <parameter name="NUM_TAPS" value="4" />
+  <parameter name="COEFF_SIGNED" value="1" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_add_tree.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_mult.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_2_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_3_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_4_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_round_sat.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_rotate_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_pip_bunch.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_pip_merge.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_shift_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_pipelined_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_edge_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_mirror.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_h_kernel.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_h_kernel_mirror.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_h_kernel_422.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_serial_divider.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_binary_to_gray.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_gray_to_binary.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_counter_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_fifo_input.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_fifo_output.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_common_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_fifo_input.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_fifo_output.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_token_fifo_input.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_base.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_init_ready.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_init_valid.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_init_phase.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_ctrl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_coeff.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_infifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_outfifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_backend.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_meminit.qip"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp.ocp"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_horiz_scaler_algo_comp_2460_7xwqn7i.v"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_mtm_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_common_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_pkg.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_add_tree.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_mult.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_2_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_3_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_4_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_mult_add.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_round_sat.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_rotate_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_pip_bunch.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_pip_merge.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_shift_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_pipelined_mux.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_edge_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_mirror.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_h_kernel.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_h_kernel_mirror.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_h_kernel_422.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_serial_divider.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_binary_to_gray.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_gray_to_binary.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_counter_clock_crosser.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_fifo_input.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_fifo_output.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_common_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_pipeline_stage.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_master.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_fifo_input.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_fifo_output.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_fifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_token_fifo_input.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_pad.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_axi_zero_strip.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_base.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_init_ready.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_init_valid.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\intel_vvp_scaler_iterative_init_phase.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_ctrl.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_coeff.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_infifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_outfifo.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_backend.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp.sv"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp_meminit.qip"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\src_hdl\intel_vvp_horiz_scaler_algo_comp.ocp"
+       attributes="" />
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_intel_vvp_scaler_1\intel_vvp_horiz_scaler_algo_comp_2460\synth\nios_system_intel_vvp_scaler_1_intel_vvp_horiz_scaler_algo_comp_2460_7xwqn7i.v"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/intel_vvp_horiz_scaler_algo_comp/intel_vvp_horiz_scaler_algo_comp_hw.tcl" />
+   <file
+       path="C:/altera_pro/25.3/ip/altera/mtm/cores/vvp/scaler/java_helpers/scaler_coeff_helper.jar" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator
+     instantiator="nios_system_intel_vvp_scaler_1_intel_vvp_scaler_h_macro_2460_otojaeq"
+     as="luma_algo_comp" />
+  <messages>
+   <message level="Info" culprit="nios_system_intel_vvp_scaler_1">"Generating: nios_system_intel_vvp_scaler_1_intel_vvp_horiz_scaler_algo_comp_2460_7xwqn7i"</message>
+  </messages>
+ </entity>
+</deploy>

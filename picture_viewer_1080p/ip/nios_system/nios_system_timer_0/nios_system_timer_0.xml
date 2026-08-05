@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<deploy
+ date="2026.08.05.19:46:36"
+ outputDirectory="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_timer_0/">
+ <perimeter>
+  <parameter
+     name="AUTO_GENERATION_ID"
+     type="Integer"
+     defaultValue="0"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_UNIQUE_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_FAMILY"
+     type="String"
+     defaultValue="Agilex 3"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE"
+     type="String"
+     defaultValue="A3CZ135BB18AE7S"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_DEVICE_SPEEDGRADE"
+     type="String"
+     defaultValue="7"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_BOARD"
+     type="String"
+     defaultValue="default"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLK_CLOCK_RATE"
+     type="Long"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLK_CLOCK_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_CLK_RESET_DOMAIN"
+     type="Integer"
+     defaultValue="-1"
+     onHdl="0"
+     affectsHdl="1" />
+  <parameter
+     name="AUTO_S1_CPU_INFO_ID"
+     type="String"
+     defaultValue=""
+     onHdl="0"
+     affectsHdl="1" />
+  <interface name="clk" kind="clock" start="0">
+   <property name="clockRate" value="0" />
+   <property name="externallyDriven" value="false" />
+   <property name="ptfSchematicName" value="" />
+   <port name="clk" direction="input" role="clk" width="1" />
+  </interface>
+  <interface name="reset" kind="reset" start="0">
+   <property name="associatedClock" value="clk" />
+   <property name="synchronousEdges" value="DEASSERT" />
+   <port name="reset_n" direction="input" role="reset_n" width="1" />
+  </interface>
+  <interface name="s1" kind="avalon" start="0">
+   <property name="addressAlignment" value="NATIVE" />
+   <property name="addressGroup" value="0" />
+   <property name="addressSpan" value="8" />
+   <property name="addressUnits" value="WORDS" />
+   <property name="alwaysBurstMaxBurst" value="false" />
+   <property name="associatedClock" value="clk" />
+   <property name="associatedReset" value="reset" />
+   <property name="bitsPerSymbol" value="8" />
+   <property name="bridgedAddressOffset" value="0" />
+   <property name="bridgesToMaster" value="" />
+   <property name="burstOnBurstBoundariesOnly" value="false" />
+   <property name="burstcountUnits" value="WORDS" />
+   <property name="constantBurstBehavior" value="false" />
+   <property name="explicitAddressSpan" value="0" />
+   <property name="holdTime" value="0" />
+   <property name="interleaveBursts" value="false" />
+   <property name="isBigEndian" value="false" />
+   <property name="isFlash" value="false" />
+   <property name="isMemoryDevice" value="false" />
+   <property name="isNonVolatileStorage" value="false" />
+   <property name="linewrapBursts" value="false" />
+   <property name="maximumPendingReadTransactions" value="0" />
+   <property name="maximumPendingWriteTransactions" value="0" />
+   <property name="minimumReadLatency" value="1" />
+   <property name="minimumResponseLatency" value="1" />
+   <property name="minimumUninterruptedRunLength" value="1" />
+   <property name="prSafe" value="false" />
+   <property name="printableDevice" value="false" />
+   <property name="readLatency" value="0" />
+   <property name="readWaitStates" value="1" />
+   <property name="readWaitTime" value="1" />
+   <property name="registerIncomingSignals" value="false" />
+   <property name="registerOutgoingSignals" value="false" />
+   <property name="setupTime" value="0" />
+   <property name="timingUnits" value="Cycles" />
+   <property name="transparentBridge" value="false" />
+   <property name="waitrequestAllowance" value="0" />
+   <property name="waitrequestTimeout" value="1024" />
+   <property name="wellBehavedWaitrequest" value="false" />
+   <property name="writeLatency" value="0" />
+   <property name="writeWaitStates" value="0" />
+   <property name="writeWaitTime" value="0" />
+   <property name="dfhFeatureGuid" value="0" />
+   <property name="dfhGroupId" value="0" />
+   <property name="dfhParameterId" value="" />
+   <property name="dfhParameterName" value="" />
+   <property name="dfhParameterVersion" value="" />
+   <property name="dfhParameterData" value="" />
+   <property name="dfhParameterDataLength" value="" />
+   <property name="dfhFeatureMajorVersion" value="0" />
+   <property name="dfhFeatureMinorVersion" value="0" />
+   <property name="dfhFeatureId" value="35" />
+   <property name="dfhFeatureType" value="3" />
+   <port name="address" direction="input" role="address" width="3" />
+   <port name="writedata" direction="input" role="writedata" width="16" />
+   <port name="readdata" direction="output" role="readdata" width="16" />
+   <port name="chipselect" direction="input" role="chipselect" width="1" />
+   <port name="write_n" direction="input" role="write_n" width="1" />
+  </interface>
+  <interface name="irq" kind="interrupt" start="0">
+   <property name="associatedAddressablePoint" value="nios_system_timer_0.s1" />
+   <property name="associatedClock" value="clk" />
+   <property name="associatedReset" value="reset" />
+   <property name="bridgedReceiverOffset" value="0" />
+   <property name="bridgesToReceiver" value="" />
+   <property name="irqScheme" value="NONE" />
+   <port name="irq" direction="output" role="irq" width="1" />
+  </interface>
+ </perimeter>
+ <entity kind="nios_system_timer_0" version="1.0" name="nios_system_timer_0">
+  <parameter name="AUTO_CLK_CLOCK_RATE" value="-1" />
+  <parameter name="AUTO_GENERATION_ID" value="0" />
+  <parameter name="AUTO_DEVICE" value="A3CZ135BB18AE7S" />
+  <parameter name="AUTO_DEVICE_FAMILY" value="Agilex 3" />
+  <parameter name="AUTO_BOARD" value="default" />
+  <parameter name="AUTO_CLK_RESET_DOMAIN" value="-1" />
+  <parameter name="AUTO_CLK_CLOCK_DOMAIN" value="-1" />
+  <parameter name="AUTO_UNIQUE_ID" value="" />
+  <parameter name="AUTO_S1_CPU_INFO_ID" value="" />
+  <parameter name="AUTO_DEVICE_SPEEDGRADE" value="7" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_timer_0\synth\nios_system_timer_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_timer_0\synth\nios_system_timer_0.v"
+       attributes="CONTAINS_INLINE_CONFIGURATION" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/nios_system_timer_0.ip" />
+  </sourceFiles>
+  <childSourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/eip/altera_avalon_timer/altera_avalon_timer_hw.tcl" />
+  </childSourceFiles>
+  <messages>
+   <message level="Info" culprit="nios_system_timer_0">"Generating: nios_system_timer_0"</message>
+   <message level="Info" culprit="nios_system_timer_0">"Generating: nios_system_timer_0_altera_avalon_timer_1935_sdpxrry"</message>
+   <message level="Info" culprit="timer_0">Starting RTL generation for module 'nios_system_timer_0_altera_avalon_timer_1935_sdpxrry'</message>
+   <message level="Info" culprit="timer_0"><![CDATA[  Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_pro/25.3/quartus/bin64//perl/bin/perl.exe -I C:/altera_pro/25.3/quartus/bin64//perl/lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin/europa -I C:/altera_pro/25.3/quartus/sopc_builder/bin/perl_lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin -I C:/altera_pro/25.3/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_timer -- C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_timer/generate_rtl.pl --name=nios_system_timer_0_altera_avalon_timer_1935_sdpxrry --dir=C:/Users/cbrut/AppData/Local/Temp/alt0670_4812043462907528463.dir/0001_timer_0_gen/ --quartus_dir=C:/altera_pro/25.3/quartus --verilog --config=C:/Users/cbrut/AppData/Local/Temp/alt0670_4812043462907528463.dir/0001_timer_0_gen//nios_system_timer_0_altera_avalon_timer_1935_sdpxrry_component_configuration.pl --do_build_sim=0}]]]></message>
+   <message level="Info" culprit="timer_0">Done RTL generation for module 'nios_system_timer_0_altera_avalon_timer_1935_sdpxrry'</message>
+  </messages>
+ </entity>
+ <entity
+   kind="altera_avalon_timer"
+   version="19.3.5"
+   name="nios_system_timer_0_altera_avalon_timer_1935_sdpxrry">
+  <parameter name="loadValue" value="79999" />
+  <parameter name="timeoutPulseOutput" value="false" />
+  <parameter name="period" value="1" />
+  <parameter name="periodUnitsString" value="ms" />
+  <parameter name="mult" value="0.001" />
+  <parameter name="ticksPerSec" value="1000.0" />
+  <parameter name="systemFrequency" value="80000000" />
+  <parameter name="alwaysRun" value="false" />
+  <parameter name="valueInSecond" value="0.001" />
+  <parameter name="fixedPeriod" value="false" />
+  <parameter name="counterSize" value="32" />
+  <parameter name="periodUnits" value="MSEC" />
+  <parameter name="watchdogPulse" value="2" />
+  <parameter name="slave_address_width" value="3" />
+  <parameter name="resetOutput" value="false" />
+  <parameter name="snapshot" value="true" />
+  <parameter name="timerPreset" value="FULL_FEATURED" />
+  <generatedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_timer_0\altera_avalon_timer_1935\synth\nios_system_timer_0_altera_avalon_timer_1935_sdpxrry.v"
+       attributes="" />
+  </generatedFiles>
+  <childGeneratedFiles>
+   <file
+       path="C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\ip\nios_system\nios_system_timer_0\altera_avalon_timer_1935\synth\nios_system_timer_0_altera_avalon_timer_1935_sdpxrry.v"
+       attributes="" />
+  </childGeneratedFiles>
+  <sourceFiles>
+   <file
+       path="C:/altera_pro/25.3/ip/altera/eip/altera_avalon_timer/altera_avalon_timer_hw.tcl" />
+  </sourceFiles>
+  <childSourceFiles/>
+  <instantiator instantiator="nios_system_timer_0" as="timer_0" />
+  <messages>
+   <message level="Info" culprit="nios_system_timer_0">"Generating: nios_system_timer_0_altera_avalon_timer_1935_sdpxrry"</message>
+   <message level="Info" culprit="timer_0">Starting RTL generation for module 'nios_system_timer_0_altera_avalon_timer_1935_sdpxrry'</message>
+   <message level="Info" culprit="timer_0"><![CDATA[  Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_pro/25.3/quartus/bin64//perl/bin/perl.exe -I C:/altera_pro/25.3/quartus/bin64//perl/lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin/europa -I C:/altera_pro/25.3/quartus/sopc_builder/bin/perl_lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin -I C:/altera_pro/25.3/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_timer -- C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_timer/generate_rtl.pl --name=nios_system_timer_0_altera_avalon_timer_1935_sdpxrry --dir=C:/Users/cbrut/AppData/Local/Temp/alt0670_4812043462907528463.dir/0001_timer_0_gen/ --quartus_dir=C:/altera_pro/25.3/quartus --verilog --config=C:/Users/cbrut/AppData/Local/Temp/alt0670_4812043462907528463.dir/0001_timer_0_gen//nios_system_timer_0_altera_avalon_timer_1935_sdpxrry_component_configuration.pl --do_build_sim=0}]]]></message>
+   <message level="Info" culprit="timer_0">Done RTL generation for module 'nios_system_timer_0_altera_avalon_timer_1935_sdpxrry'</message>
+  </messages>
+ </entity>
+</deploy>

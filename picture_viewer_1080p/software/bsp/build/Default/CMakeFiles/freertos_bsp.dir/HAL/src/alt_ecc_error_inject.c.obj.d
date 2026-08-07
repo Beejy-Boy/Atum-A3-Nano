@@ -1,0 +1,4 @@
+CMakeFiles/freertos_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj: \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/src/alt_ecc_error_inject.c \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/system.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/linker.h

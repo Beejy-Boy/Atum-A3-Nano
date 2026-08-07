@@ -1,5 +1,5 @@
 Design Assistant report for golden_top
-Wed Aug  5 20:03:46 2026
+Fri Aug  7 16:16:21 2026
 Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 
 
@@ -11,8 +11,8 @@ Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
   3. CLK-30026 - Missing Clock Assignment
   4. TMC-20019 - Partial Multicycle Assignment
   5. TMC-20025 - Ignored or Overridden Constraints
-  6. TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold
-  7. TMC-20026 - Empty Collection Due To Unmatched Filter
+  6. TMC-20026 - Empty Collection Due To Unmatched Filter
+  7. TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold
   8. RDC-50003 - Multiple Asynchronous Reset Synchronizers in the Same Clock Domain
   9. CDC-50001 - 1-Bit Asynchronous Transfer Not Synchronized
  10. CDC-50002 - 1-Bit Asynchronous Transfer with Insufficient Constraints
@@ -112,8 +112,8 @@ on the Quartus Prime software download page.
 ; CLK-30026 - Missing Clock Assignment                                                                     ; High     ; 1          ; 0      ; sdc                                            ;
 ; TMC-20019 - Partial Multicycle Assignment                                                                ; High     ; 1          ; 0      ; sdc                                            ;
 ; TMC-20025 - Ignored or Overridden Constraints                                                            ; Medium   ; 18         ; 0      ; sdc                                            ;
-; TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold                          ; Medium   ; 9          ; 0      ; route                                          ;
 ; TMC-20026 - Empty Collection Due To Unmatched Filter                                                     ; Medium   ; 7          ; 0      ; sdc                                            ;
+; TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold                          ; Medium   ; 7          ; 0      ; route                                          ;
 ; RDC-50003 - Multiple Asynchronous Reset Synchronizers in the Same Clock Domain                           ; Medium   ; 1          ; 0      ; reset-usage, reset-reachability                ;
 ; CDC-50001 - 1-Bit Asynchronous Transfer Not Synchronized                                                 ; High     ; 0          ; 0      ; synchronizer                                   ;
 ; CDC-50002 - 1-Bit Asynchronous Transfer with Insufficient Constraints                                    ; High     ; 0          ; 0      ; synchronizer                                   ;
@@ -243,30 +243,6 @@ Rule Parameters:      	max_violations = 5000
 
 Status:		FAIL
 Severity:		Medium
-Number of violations: 	9
-Rule Parameters:      	
-		max_violations = 5000
-		maximum_setup_slack = 0
-		to_clock_filter = "*"
-+----------------------------------------------------------------------------------------------------------------------------------------+
-; TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold                                                        ;
-+------------------------+-------------+-------------------------------------------------------+--------------------------------+--------+
-; Worst-Case Setup Slack ; From Node   ; To Node                                               ; Estimated Delay Added for Hold ; Waived ;
-+------------------------+-------------+-------------------------------------------------------+--------------------------------+--------+
-; -0.339                 ; DRAM_DQ[10] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[10] ; 0.629                          ;        ;
-; -0.322                 ; DRAM_DQ[14] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[14] ; 0.882                          ;        ;
-; -0.173                 ; DRAM_DQ[12] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[12] ; 0.704                          ;        ;
-; -0.111                 ; DRAM_DQ[13] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[13] ; 0.507                          ;        ;
-; -0.103                 ; DRAM_DQ[26] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[26] ; 0.158                          ;        ;
-; -0.093                 ; DRAM_DQ[2]  ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[2]  ; 0.463                          ;        ;
-; -0.081                 ; DRAM_DQ[25] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[25] ; 0.146                          ;        ;
-; -0.054                 ; DRAM_DQ[6]  ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[6]  ; 0.444                          ;        ;
-; -0.026                 ; DRAM_DQ[29] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[29] ; 0.272                          ;        ;
-+------------------------+-------------+-------------------------------------------------------+--------------------------------+--------+
-
-
-Status:		FAIL
-Severity:		Medium
 Number of violations: 	7
 Rule Parameters:      	max_violations = 5000
 +-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
@@ -282,6 +258,28 @@ Rule Parameters:      	max_violations = 5000
 ; CLOCK1_50                                                     ; get_ports CLOCK1_50                                                         ; golden_top.sdc:11      ;        ;
 ; CLOCK3_50                                                     ; get_ports CLOCK3_50                                                         ; golden_top.sdc:13      ;        ;
 +---------------------------------------------------------------+-----------------------------------------------------------------------------+------------------------+--------+
+
+
+Status:		FAIL
+Severity:		Medium
+Number of violations: 	7
+Rule Parameters:      	
+		max_violations = 5000
+		maximum_setup_slack = 0
+		to_clock_filter = "*"
++----------------------------------------------------------------------------------------------------------------------------------------+
+; TMC-20210 - Paths Failing Setup Analysis with High Routing Delay Added for Hold                                                        ;
++------------------------+-------------+-------------------------------------------------------+--------------------------------+--------+
+; Worst-Case Setup Slack ; From Node   ; To Node                                               ; Estimated Delay Added for Hold ; Waived ;
++------------------------+-------------+-------------------------------------------------------+--------------------------------+--------+
+; -0.306                 ; DRAM_DQ[14] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[14] ; 0.882                          ;        ;
+; -0.241                 ; DRAM_DQ[25] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[25] ; 0.019                          ;        ;
+; -0.23                  ; DRAM_DQ[10] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[10] ; 0.581                          ;        ;
+; -0.122                 ; DRAM_DQ[12] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[12] ; 0.607                          ;        ;
+; -0.034                 ; DRAM_DQ[26] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[26] ; 0.066                          ;        ;
+; -0.026                 ; DRAM_DQ[13] ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[13] ; 0.554                          ;        ;
+; -0.012                 ; DRAM_DQ[2]  ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[2]  ; 0.381                          ;        ;
++------------------------+-------------+-------------------------------------------------------+--------------------------------+--------+
 
 
 Status:		FAIL

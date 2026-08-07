@@ -3,34 +3,34 @@ Timing Analyzer Summary
 ------------------------------------------------------------
 
 Type  : Setup 'nios_system_Inst|iopll|iopll_outclk2'
-Slack : -0.339
-TNS   : -1.316
+Slack : -0.306
+TNS   : -0.971
 Corner: Slow fix6a 0C Model
 
-Type  : Setup 'nios_system_Inst|iopll|iopll_outclk0'
-Slack : 2.740
+Type  : Setup 'clk_dram_ext'
+Slack : 2.787
 TNS   : 0.000
 Corner: Slow fix6 0C Model
 
-Type  : Setup 'clk_dram_ext'
-Slack : 3.184
+Type  : Setup 'nios_system_Inst|iopll|iopll_outclk0'
+Slack : 2.853
 TNS   : 0.000
 Corner: Slow fix6 0C Model
 
 Type  : Setup 'CLOCK2_50'
-Slack : 19.466
+Slack : 19.410
 TNS   : 0.000
 Corner: Slow fix6 0C Model
 
-Type  : Hold 'nios_system_Inst|iopll|iopll_outclk2'
-Slack : -0.011
-TNS   : -0.018
-Corner: Fast fix6 0C Model
-
 Type  : Hold 'clk_dram_ext'
-Slack : 0.016
+Slack : 0.005
 TNS   : 0.000
 Corner: Slow fix6 100C Model
+
+Type  : Hold 'nios_system_Inst|iopll|iopll_outclk2'
+Slack : 0.012
+TNS   : 0.000
+Corner: Fast fix6 0C Model
 
 Type  : Hold 'nios_system_Inst|iopll|iopll_outclk0'
 Slack : 0.027
@@ -38,17 +38,17 @@ TNS   : 0.000
 Corner: Fast fix6 0C Model
 
 Type  : Hold 'CLOCK2_50'
-Slack : 0.105
+Slack : 0.103
 TNS   : 0.000
 Corner: Fast fix6 0C Model
 
 Type  : Recovery 'nios_system_Inst|iopll|iopll_outclk0'
-Slack : 8.547
+Slack : 8.142
 TNS   : 0.000
 Corner: Slow fix6 0C Model
 
 Type  : Removal 'nios_system_Inst|iopll|iopll_outclk0'
-Slack : 0.160
+Slack : 0.174
 TNS   : 0.000
 Corner: Fast fix6 0C Model
 
@@ -73,7 +73,7 @@ TNS   : 0.000
 Corner: Slow fix6a 0C Model
 
 Type  : Minimum Pulse Width 'nios_system_Inst|iopll|iopll_outclk2'
-Slack : 5.493
+Slack : 5.494
 TNS   : 0.000
 Corner: Slow fix6a 0C Model
 
@@ -83,7 +83,7 @@ TNS   : 0.000
 Corner: Slow fix6 100C Model
 
 Type  : Minimum Pulse Width 'CLOCK2_50'
-Slack : 8.562
+Slack : 8.568
 TNS   : 0.000
 Corner: Slow fix6 100C Model
 
@@ -98,13 +98,13 @@ TNS   : 0.000
 Corner: Slow fix6 0C Model
 
 Type  : Net Delay 'set_net_delay'
-Slack : 9.086
+Slack : 9.067
 
 Type  : Net Delay 'set_net_delay'
-Slack : 9.191
+Slack : 9.194
 
 Type  : Net Delay 'set_net_delay'
-Slack : 9.222
+Slack : 9.263
 
 Type  : Net Delay 'set_net_delay'
 Slack : Invalid clock

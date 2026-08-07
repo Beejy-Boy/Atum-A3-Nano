@@ -1,0 +1,18 @@
+17:11:59 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Reporting memory available for stack + heap in hello.elf.
+[ 99%] Creating onchip_memory.hex.
+[100%] Creating hello.elf.objdump.
+[100%] Built target create-objdump
+hello.elf
+ * 225.55 KB - Program size (code + initialized data).
+ * 280.13 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-hex
+
+17:12:03 Build Finished. 0 errors, 0 warnings. (took 4s.106ms)
+

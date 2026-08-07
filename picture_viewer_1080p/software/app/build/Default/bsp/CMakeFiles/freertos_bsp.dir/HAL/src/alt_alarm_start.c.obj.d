@@ -1,0 +1,27 @@
+bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_alarm_start.c.obj: \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/src/alt_alarm_start.c \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/errno.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/errno.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/reent.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_ansi.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/newlib.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/_newlib_version.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/config.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/ieeefp.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/features.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/lib/gcc/riscv32-unknown-elf/13.2.0/include/stddef.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/cdefs.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_default_types.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/_types.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/machine/_types.h \
+ C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/riscv32-unknown-elf/include/sys/lock.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/sys/alt_alarm.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/sys/alt_llist.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/alt_types.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/priv/alt_alarm.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/sys/alt_irq.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/intel_niosv.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/alt_types.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/HAL/inc/io.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/system.h \
+ C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/linker.h

@@ -1,0 +1,6 @@
+17:11:55 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+
+17:11:59 Build Finished. 0 errors, 0 warnings. (took 3s.433ms)
+

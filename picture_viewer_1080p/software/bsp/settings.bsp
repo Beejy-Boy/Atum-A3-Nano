@@ -3,14 +3,14 @@
     <Tool>PD-BSP</Tool>
     <BspType>freertos</BspType>
     <BspVersion>default</BspVersion>
-    <BspGeneratedTimeStamp>5 Aug 2026 8:07:38 pm</BspGeneratedTimeStamp>
-    <BspGeneratedUnixTimeStamp>1785924458007</BspGeneratedUnixTimeStamp>
+    <BspGeneratedTimeStamp>7 Aug 2026 4:28:22 pm</BspGeneratedTimeStamp>
+    <BspGeneratedUnixTimeStamp>1786084102543</BspGeneratedUnixTimeStamp>
     <BspGeneratedLocation>C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\software\bsp</BspGeneratedLocation>
     <BspSettingsFile>C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\software\bsp\settings.bsp</BspSettingsFile>
     <QsysFile>../../nios_system.qsys</QsysFile>
     <QuartusProjectFile>../../golden_top.qpf</QuartusProjectFile>
     <QuartusRevision>golden_top</QuartusRevision>
-    <SystemFileHash>3210e774ae1bab6eb862b14fb6de6556cbe5bbd9fec346b1754e376f85e8cd5e</SystemFileHash>
+    <SystemFileHash>61e52e272cb4113ba5785f7c68cd3cd32c48ec40e737745d9b5360c75f0bd</SystemFileHash>
     <JdiFile>default</JdiFile>
     <Cpu>niosv_g</Cpu>
     <Setting>

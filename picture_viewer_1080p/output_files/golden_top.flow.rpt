@@ -1,5 +1,5 @@
 Flow report for golden_top
-Wed Aug  5 20:04:08 2026
+Fri Aug  7 16:16:40 2026
 Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 
 
@@ -19,7 +19,7 @@ Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 +------------------------------------------------------------------------------+
 ; Flow Summary                                                                 ;
 +---------------------------------+--------------------------------------------+
-; Flow Status                     ; Successful - Wed Aug  5 20:04:07 2026      ;
+; Flow Status                     ; Successful - Fri Aug  7 16:16:40 2026      ;
 ; Quartus Prime Version           ; 25.3.0 Build 109 09/24/2025 SC Pro Edition ;
 ; Revision Name                   ; golden_top                                 ;
 ; Top-level Entity Name           ; golden_top                                 ;
@@ -28,8 +28,8 @@ Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 ; Timing Models                   ; Final                                      ;
 ; Power Models                    ; Final                                      ;
 ; Device Status                   ; Final                                      ;
-; Logic utilization (in ALMs)     ; 6,869 / 45,800 ( 15 % )                    ;
-; Total dedicated logic registers ; 8801                                       ;
+; Logic utilization (in ALMs)     ; 6,894 / 45,800 ( 15 % )                    ;
+; Total dedicated logic registers ; 8792                                       ;
 ; Total pins                      ; 69 / 208 ( 33 % )                          ;
 ; Total block memory bits         ; 4,293,056 / 7,229,440 ( 59 % )             ;
 ; Total RAM Blocks                ; 274 / 353 ( 78 % )                         ;
@@ -44,7 +44,7 @@ Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 +-------------------+---------------------+
 ; Option            ; Setting             ;
 +-------------------+---------------------+
-; Start date & time ; 08/05/2026 19:57:26 ;
+; Start date & time ; 08/07/2026 16:10:55 ;
 ; Main task         ; Compilation         ;
 ; Revision Name     ; golden_top          ;
 +-------------------+---------------------+
@@ -55,11 +55,11 @@ Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 +----------------------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
 ; Assignment Name            ; Value                                                                                                                                        ; Default Value ; Entity Name ; Section Id ;
 +----------------------------+----------------------------------------------------------------------------------------------------------------------------------------------+---------------+-------------+------------+
-; COMPILER_SIGNATURE_ID      ; 20702284628307.178592384633284                                                                                                               ; --            ; --          ; --         ;
+; COMPILER_SIGNATURE_ID      ; 204681503719763.178608305621892                                                                                                              ; --            ; --          ; --         ;
 ; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/agilex_reset_release/agilex_reset_release.cmp                                 ; --            ; --          ; --         ;
 ; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/agilex_reset_release.ip                                                       ; --            ; --          ; --         ;
-; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_33284_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.cmp       ; --            ; --          ; --         ;
-; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_33284_0/sld/ipgen/alt_sld_fab_0.ip                      ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_21892_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.cmp       ; --            ; --          ; --         ;
+; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_21892_0/sld/ipgen/alt_sld_fab_0.ip                      ; --            ; --          ; --         ;
 ; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/clock_in/clock_in.cmp                                          ; --            ; --          ; --         ;
 ; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/clock_in.ip                                                    ; --            ; --          ; --         ;
 ; MISC_FILE                  ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/core_sdram_axi4/core_sdram_axi4.cmp                            ; --            ; --          ; --         ;
@@ -106,7 +106,7 @@ Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 ; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/sysid_qsys/sysid_qsys.regmap                                   ; --            ; --          ; --         ;
 ; SLD_FILE                   ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/nios_system/nios_system.regmap                                                ; --            ; --          ; --         ;
 ; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/agilex_reset_release/agilex_reset_release.sopcinfo                            ; --            ; --          ; --         ;
-; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_33284_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.sopcinfo  ; --            ; --          ; --         ;
+; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/dni/sandboxes/BeejPro_21892_0/sld/ipgen/alt_sld_fab_0/alt_sld_fab_0.sopcinfo  ; --            ; --          ; --         ;
 ; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/clock_in/clock_in.sopcinfo                                     ; --            ; --          ; --         ;
 ; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/core_sdram_axi4/core_sdram_axi4.sopcinfo                       ; --            ; --          ; --         ;
 ; SOPCINFO_FILE              ; C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/iopll/iopll.sopcinfo                                           ; --            ; --          ; --         ;
@@ -133,11 +133,11 @@ Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 +-----------------+--------------+---------------------+
 ; Module Name     ; Elapsed Time ; Peak Virtual Memory ;
 +-----------------+--------------+---------------------+
-; Synthesis       ; 00:01:38     ; 1379 MB             ;
-; Fitter          ; 00:04:26     ; 7532 MB             ;
-; Timing Analyzer ; 00:00:12     ; 1475 MB             ;
-; Assembler       ; 00:00:19     ; 2844 MB             ;
-; Total           ; 00:06:35     ; --                  ;
+; Synthesis       ; 00:01:27     ; 1380 MB             ;
+; Fitter          ; 00:03:45     ; 7631 MB             ;
+; Timing Analyzer ; 00:00:11     ; 1473 MB             ;
+; Assembler       ; 00:00:16     ; 2849 MB             ;
+; Total           ; 00:05:39     ; --                  ;
 +-----------------+--------------+---------------------+
 
 

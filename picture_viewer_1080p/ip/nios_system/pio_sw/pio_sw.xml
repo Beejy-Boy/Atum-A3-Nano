@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <deploy
- date="2026.08.05.19:46:36"
+ date="2026.08.07.16:10:20"
  outputDirectory="C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/ip/nios_system/pio_sw/">
  <perimeter>
   <parameter
@@ -183,7 +183,7 @@
    <message level="Info" culprit="pio_sw">"Generating: pio_sw"</message>
    <message level="Info" culprit="pio_sw">"Generating: pio_sw_altera_avalon_pio_1924_axvcemy"</message>
    <message level="Info" culprit="pio_sw">Starting RTL generation for module 'pio_sw_altera_avalon_pio_1924_axvcemy'</message>
-   <message level="Info" culprit="pio_sw"><![CDATA[  Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_pro/25.3/quartus/bin64//perl/bin/perl.exe -I C:/altera_pro/25.3/quartus/bin64//perl/lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin/europa -I C:/altera_pro/25.3/quartus/sopc_builder/bin/perl_lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin -I C:/altera_pro/25.3/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio -- C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio/generate_rtl.pl --name=pio_sw_altera_avalon_pio_1924_axvcemy --dir=C:/Users/cbrut/AppData/Local/Temp/alt0670_8386727514909262141.dir/0001_pio_sw_gen/ --quartus_dir=C:/altera_pro/25.3/quartus --verilog --config=C:/Users/cbrut/AppData/Local/Temp/alt0670_8386727514909262141.dir/0001_pio_sw_gen//pio_sw_altera_avalon_pio_1924_axvcemy_component_configuration.pl --do_build_sim=0}]]]></message>
+   <message level="Info" culprit="pio_sw"><![CDATA[  Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_pro/25.3/quartus/bin64//perl/bin/perl.exe -I C:/altera_pro/25.3/quartus/bin64//perl/lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin/europa -I C:/altera_pro/25.3/quartus/sopc_builder/bin/perl_lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin -I C:/altera_pro/25.3/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio -- C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio/generate_rtl.pl --name=pio_sw_altera_avalon_pio_1924_axvcemy --dir=C:/Users/cbrut/AppData/Local/Temp/alt0672_10958767067453902868.dir/0001_pio_sw_gen/ --quartus_dir=C:/altera_pro/25.3/quartus --verilog --config=C:/Users/cbrut/AppData/Local/Temp/alt0672_10958767067453902868.dir/0001_pio_sw_gen//pio_sw_altera_avalon_pio_1924_axvcemy_component_configuration.pl --do_build_sim=0}]]]></message>
    <message level="Info" culprit="pio_sw">Done RTL generation for module 'pio_sw_altera_avalon_pio_1924_axvcemy'</message>
   </messages>
  </entity>
@@ -231,7 +231,7 @@
   <messages>
    <message level="Info" culprit="pio_sw">"Generating: pio_sw_altera_avalon_pio_1924_axvcemy"</message>
    <message level="Info" culprit="pio_sw">Starting RTL generation for module 'pio_sw_altera_avalon_pio_1924_axvcemy'</message>
-   <message level="Info" culprit="pio_sw"><![CDATA[  Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_pro/25.3/quartus/bin64//perl/bin/perl.exe -I C:/altera_pro/25.3/quartus/bin64//perl/lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin/europa -I C:/altera_pro/25.3/quartus/sopc_builder/bin/perl_lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin -I C:/altera_pro/25.3/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio -- C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio/generate_rtl.pl --name=pio_sw_altera_avalon_pio_1924_axvcemy --dir=C:/Users/cbrut/AppData/Local/Temp/alt0670_8386727514909262141.dir/0001_pio_sw_gen/ --quartus_dir=C:/altera_pro/25.3/quartus --verilog --config=C:/Users/cbrut/AppData/Local/Temp/alt0670_8386727514909262141.dir/0001_pio_sw_gen//pio_sw_altera_avalon_pio_1924_axvcemy_component_configuration.pl --do_build_sim=0}]]]></message>
+   <message level="Info" culprit="pio_sw"><![CDATA[  Generation command is [exec cmd /c {set LC_ALL=C&& C:/altera_pro/25.3/quartus/bin64//perl/bin/perl.exe -I C:/altera_pro/25.3/quartus/bin64//perl/lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin/europa -I C:/altera_pro/25.3/quartus/sopc_builder/bin/perl_lib -I C:/altera_pro/25.3/quartus/sopc_builder/bin -I C:/altera_pro/25.3/quartus/../ip/altera/sopc_builder_ip/common -I C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio -- C:/altera_pro/25.3/quartus/../ip/altera/eip/altera_avalon_pio/generate_rtl.pl --name=pio_sw_altera_avalon_pio_1924_axvcemy --dir=C:/Users/cbrut/AppData/Local/Temp/alt0672_10958767067453902868.dir/0001_pio_sw_gen/ --quartus_dir=C:/altera_pro/25.3/quartus --verilog --config=C:/Users/cbrut/AppData/Local/Temp/alt0672_10958767067453902868.dir/0001_pio_sw_gen//pio_sw_altera_avalon_pio_1924_axvcemy_component_configuration.pl --do_build_sim=0}]]]></message>
    <message level="Info" culprit="pio_sw">Done RTL generation for module 'pio_sw_altera_avalon_pio_1924_axvcemy'</message>
   </messages>
  </entity>

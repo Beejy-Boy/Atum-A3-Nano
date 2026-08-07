@@ -1,0 +1,3 @@
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/build/Default/CMakeFiles/freertos_bsp.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/build/Default/CMakeFiles/edit_cache.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/build/Default/CMakeFiles/rebuild_cache.dir

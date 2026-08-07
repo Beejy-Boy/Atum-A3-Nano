@@ -2,7 +2,7 @@
 #
 # Machine generated for CPU 'niosv_g' in SOPC Builder design 'nios_system'
 #
-# Generated: Wed Aug 05 20:07:40 AEST 2026
+# Generated: Fri Aug 07 16:28:24 AEST 2026
 
 # DO NOT MODIFY THIS FILE
 #

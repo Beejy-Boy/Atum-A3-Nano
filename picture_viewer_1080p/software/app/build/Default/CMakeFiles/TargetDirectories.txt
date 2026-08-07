@@ -1,0 +1,9 @@
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/CMakeFiles/hello.elf.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/CMakeFiles/create-objdump.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/CMakeFiles/niosv-stack-report.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/CMakeFiles/create-hex.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/CMakeFiles/edit_cache.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/CMakeFiles/rebuild_cache.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/bsp/CMakeFiles/freertos_bsp.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/bsp/CMakeFiles/edit_cache.dir
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default/bsp/CMakeFiles/rebuild_cache.dir

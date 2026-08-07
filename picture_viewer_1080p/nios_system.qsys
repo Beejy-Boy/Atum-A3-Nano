@@ -432,32 +432,6 @@ https://fpgasoftware.intel.com/eula.-->
             &lt;/value&gt;
         &lt;/entry&gt;
         &lt;entry&gt;
-            &lt;key&gt;intel_vvp_fr2cv_cv_clk_out&lt;/key&gt;
-            &lt;value&gt;
-                &lt;connectionPointName&gt;intel_vvp_fr2cv_cv_clk_out&lt;/connectionPointName&gt;
-                &lt;suppliedSystemInfos/&gt;
-                &lt;consumedSystemInfos&gt;
-                    &lt;entry&gt;
-                        &lt;key&gt;CLOCK_RATE&lt;/key&gt;
-                        &lt;value&gt;0&lt;/value&gt;
-                    &lt;/entry&gt;
-                &lt;/consumedSystemInfos&gt;
-            &lt;/value&gt;
-        &lt;/entry&gt;
-        &lt;entry&gt;
-            &lt;key&gt;iopll_vga_outclk1&lt;/key&gt;
-            &lt;value&gt;
-                &lt;connectionPointName&gt;iopll_vga_outclk1&lt;/connectionPointName&gt;
-                &lt;suppliedSystemInfos/&gt;
-                &lt;consumedSystemInfos&gt;
-                    &lt;entry&gt;
-                        &lt;key&gt;CLOCK_RATE&lt;/key&gt;
-                        &lt;value&gt;148484848&lt;/value&gt;
-                    &lt;/entry&gt;
-                &lt;/consumedSystemInfos&gt;
-            &lt;/value&gt;
-        &lt;/entry&gt;
-        &lt;entry&gt;
             &lt;key&gt;sdram_clk&lt;/key&gt;
             &lt;value&gt;
                 &lt;connectionPointName&gt;sdram_clk&lt;/connectionPointName&gt;
@@ -18298,11 +18272,11 @@ https://fpgasoftware.intel.com/eula.-->
             <ipxact:busType vendor="intel" library="intel" name="avalon" version="25.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
-            <ipxact:name>niosv_g.timer_sw_agent</ipxact:name>
+            <ipxact:name>sys_clk.s1</ipxact:name>
             <ipxact:busType vendor="intel" library="intel" name="avalon" version="25.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
-            <ipxact:name>sys_clk.s1</ipxact:name>
+            <ipxact:name>niosv_g.timer_sw_agent</ipxact:name>
             <ipxact:busType vendor="intel" library="intel" name="avalon" version="25.3"></ipxact:busType>
           </ipxact:busInterface>
           <ipxact:busInterface>
@@ -18410,14 +18384,14 @@ https://fpgasoftware.intel.com/eula.-->
                 <ipxact:range>0x0007_fff8</ipxact:range>
               </ipxact:segment>
               <ipxact:segment>
-                <ipxact:name>niosv_g.timer_sw_agent</ipxact:name>
-                <ipxact:addressOffset>0x0001_0000</ipxact:addressOffset>
-                <ipxact:range>0x0000_0040</ipxact:range>
-              </ipxact:segment>
-              <ipxact:segment>
                 <ipxact:name>sys_clk.s1</ipxact:name>
                 <ipxact:addressOffset>0x0001_0040</ipxact:addressOffset>
                 <ipxact:range>0x0000_0020</ipxact:range>
+              </ipxact:segment>
+              <ipxact:segment>
+                <ipxact:name>niosv_g.timer_sw_agent</ipxact:name>
+                <ipxact:addressOffset>0x0001_0000</ipxact:addressOffset>
+                <ipxact:range>0x0000_0040</ipxact:range>
               </ipxact:segment>
             </ipxact:segments>
           </ipxact:addressSpace>

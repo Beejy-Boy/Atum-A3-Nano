@@ -817,11 +817,6 @@ https://fpgasoftware.intel.com/eula.-->
    }
    element jtag_uart
    {
-      datum _originalVersion
-      {
-         value = "19.3.0";
-         type = "String";
-      }
    }
 }
 </ipxact:value>

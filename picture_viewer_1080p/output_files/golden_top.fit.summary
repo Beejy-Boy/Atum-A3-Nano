@@ -1,4 +1,4 @@
-Fitter Status : Successful - Wed Aug  5 20:03:32 2026
+Fitter Status : Successful - Fri Aug  7 16:16:08 2026
 Quartus Prime Version : 25.3.0 Build 109 09/24/2025 SC Pro Edition
 Revision Name : golden_top
 Top-level Entity Name : golden_top
@@ -7,8 +7,8 @@ Device : A3CZ135BB18AE7S
 Timing Models : Final
 Power Models : Final
 Device Status : Final
-Logic utilization (in ALMs) : 6,869 / 45,800 ( 15 % )
-Total dedicated logic registers : 8801
+Logic utilization (in ALMs) : 6,894 / 45,800 ( 15 % )
+Total dedicated logic registers : 8792
 Total pins : 69 / 208 ( 33 % )
 Total block memory bits : 4,293,056 / 7,229,440 ( 59 % )
 Total RAM Blocks : 274 / 353 ( 78 % )

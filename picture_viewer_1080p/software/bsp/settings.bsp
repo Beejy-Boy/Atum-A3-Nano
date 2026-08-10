@@ -3,8 +3,8 @@
     <Tool>PD-BSP</Tool>
     <BspType>freertos</BspType>
     <BspVersion>default</BspVersion>
-    <BspGeneratedTimeStamp>7 Aug 2026 4:28:22 pm</BspGeneratedTimeStamp>
-    <BspGeneratedUnixTimeStamp>1786084102543</BspGeneratedUnixTimeStamp>
+    <BspGeneratedTimeStamp>10 Aug 2026 1:55:38 pm</BspGeneratedTimeStamp>
+    <BspGeneratedUnixTimeStamp>1786334138631</BspGeneratedUnixTimeStamp>
     <BspGeneratedLocation>C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\software\bsp</BspGeneratedLocation>
     <BspSettingsFile>C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\software\bsp\settings.bsp</BspSettingsFile>
     <QsysFile>../../nios_system.qsys</QsysFile>
@@ -498,7 +498,7 @@
         <SettingName>hal.enable_reduced_device_drivers</SettingName>
         <Identifier>ALT_USE_SMALL_DRIVERS</Identifier>
         <Type>BooleanDefineOnly</Type>
-        <Value>false</Value>
+        <Value>true</Value>
         <DefaultValue>false</DefaultValue>
         <DestinationFile>public_mk_define</DestinationFile>
         <Description>Certain drivers are compiled with reduced functionality to reduce code footprint. Not all drivers observe this setting. The altera_avalon_uart and altera_avalon_jtag_uart drivers switch from interrupt-driven to polled operation. CAUTION: Several device drivers are disabled entirely. These include the altera_avalon_cfi_flash, altera_avalon_epcs_flash_controller, and altera_avalon_lcd_16207 drivers. This can result in certain API (HAL flash access routines) to fail. You can define a symbol provided by each driver to prevent it from being removed. If true, defines ALT_USE_SMALL_DRIVERS.</Description>

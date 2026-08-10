@@ -650,3 +650,551 @@ hello.elf
  * 280.13 KB - Free for stack + heap.
 [100%] Built target niosv-stack-report
 [100%] Built target create-hex
+13:59:01 **** Clean-only build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j clean 
+13:59:06 **** Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+-- Configuring done (0.5s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/build/Default
+[  0%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/alt_ecc_exception_entry.S.obj
+[  1%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  2%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/alt_mcount.S.obj
+[  3%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/alt_vic_vector_table.S.obj
+[  4%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/crt0.S.obj
+[  5%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/machine_trap.S.obj
+[  6%] Building C object CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_env_lock.c.obj
+[  8%] Building C object CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_malloc_lock.c.obj
+[  8%] Building C object CMakeFiles/freertos_bsp.dir/FREERTOS/src/heap_wrapper.c.obj
+[  9%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/croutine.c.obj
+[ 10%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/event_groups.c.obj
+[ 11%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/list.c.obj
+[ 12%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/portable/GCC/RISC-V/port.c.obj
+[ 13%] Building ASM object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/portable/GCC/RISC-V/portASM.S.obj
+[ 13%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/stream_buffer.c.obj
+[ 14%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/queue.c.obj
+[ 15%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/tasks.c.obj
+[ 16%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/timers.c.obj
+[ 17%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_alarm_start.c.obj
+[ 18%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_busy_sleep.c.obj
+[ 19%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_close.c.obj
+[ 20%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dcache_flush.c.obj
+[ 21%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dcache_flush_all.c.obj
+[ 22%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dcache_flush_no_writeback.c.obj
+[ 23%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dev.c.obj
+[ 24%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dev_llist_insert.c.obj
+[ 25%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 26%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 27%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_do_ctors.c.obj
+[ 27%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj
+[ 28%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_do_dtors.c.obj
+[ 29%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_errno.c.obj
+[ 30%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_ecc_exception.c.obj
+[ 31%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 32%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_execve.c.obj
+[ 34%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 34%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 36%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 35%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_environ.c.obj
+[ 37%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_exit.c.obj
+[ 38%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 39%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 40%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fork.c.obj
+[ 41%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_gettod.c.obj
+[ 42%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 43%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 45%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_icache_flush.c.obj
+[ 45%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_getchar.c.obj
+[ 45%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 46%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_gmon.c.obj
+[ 48%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_getpid.c.obj
+[ 48%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 49%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_instruction_exception_register.c.obj
+[ 50%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 51%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_icache_flush_all.c.obj
+[ 52%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_iic.c.obj
+[ 53%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_kill.c.obj
+[ 56%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_iic_isr_register.c.obj
+[ 56%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 56%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_log_printf.c.obj
+[ 56%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_load.c.obj
+[ 57%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 58%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 59%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_link.c.obj
+[ 60%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_main.c.obj
+[ 61%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_putstr.c.obj
+[ 62%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_open.c.obj
+[ 63%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_putcharbuf.c.obj
+[ 64%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_printf.c.obj
+[ 65%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_putchar.c.obj
+[ 66%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_read.c.obj
+[ 66%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_settod.c.obj
+[ 68%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 68%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_times.c.obj
+[ 69%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_remap_cached.c.obj
+[ 70%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_rename.c.obj
+[ 71%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_tick.c.obj
+[ 72%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_remap_uncached.c.obj
+[ 74%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_sbrk.c.obj
+[ 74%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_stat.c.obj
+[ 75%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_uncached_free.c.obj
+[ 76%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_tls.c.obj
+[ 77%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_wait.c.obj
+[ 78%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_uncached_malloc.c.obj
+[ 79%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_unlink.c.obj
+[ 80%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 81%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_vic_isr_wrapper.c.obj
+[ 82%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_cmn_inf.c.obj
+[ 83%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_write.c.obj
+[ 85%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_cmn_dfl.c.obj
+[ 85%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_niosv.c.obj
+[ 85%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj
+[ 86%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_cmn_msg.c.obj
+[ 87%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/intel_niosv_irq.c.obj
+[ 88%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/mtimer.c.obj
+[ 89%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 90%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 91%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 92%] Building C object CMakeFiles/freertos_bsp.dir/alt_sys_init.c.obj
+[ 93%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/os_cpu_c.c.obj
+[ 94%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 95%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 96%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_sysid_qsys.c.obj
+[ 97%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_timer_sc.c.obj
+[ 98%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_timer_vars.c.obj
+[ 99%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_timer_ts.c.obj
+[100%] Linking C static library libfreertos_bsp.a
+[100%] Built target freertos_bsp
+13:59:14 Buildscript generation: app::Default in C:\Users\cbrut\AppData\Local\Atum-A3-Nano\picture_viewer_1080p\software\app\build\Default
+cmake -DCMAKE_EXPORT_COMPILE_COMMANDS:BOOL=ON -G "Unix Makefiles" "C:\\Users\\cbrut\\AppData\\Local\\Atum-A3-Nano\\picture_viewer_1080p\\software\\app" 
+-- Defaulting build type to Debug.
+-- The C compiler identification is GNU 13.2.0
+-- The CXX compiler identification is GNU 13.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-g++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- The ASM compiler identification is GNU
+-- Found assembler: C:/altera_pro/25.3/riscfree/toolchain/riscv32-unknown-elf/bin/riscv32-unknown-elf-gcc.exe
+-- Configuring done (6.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/build/Default
+13:59:20 Buildscript generation finished (took 6730 ms)
+13:59:20 **** Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  1%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_ecc_exception_entry.S.obj
+[  2%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  3%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_mcount.S.obj
+[  4%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_vic_vector_table.S.obj
+[  5%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/crt0.S.obj
+[  6%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/machine_trap.S.obj
+[  7%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_env_lock.c.obj
+[  7%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_malloc_lock.c.obj
+[  8%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FREERTOS/src/heap_wrapper.c.obj
+[  9%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/croutine.c.obj
+[ 10%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/event_groups.c.obj
+[ 11%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/list.c.obj
+[ 12%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/portable/GCC/RISC-V/portASM.S.obj
+[ 13%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/portable/GCC/RISC-V/port.c.obj
+[ 14%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/stream_buffer.c.obj
+[ 15%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_busy_sleep.c.obj
+[ 16%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/queue.c.obj
+[ 17%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/timers.c.obj
+[ 17%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/tasks.c.obj
+[ 18%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_close.c.obj
+[ 19%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dcache_flush.c.obj
+[ 20%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_alarm_start.c.obj
+[ 21%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dcache_flush_all.c.obj
+[ 23%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dev.c.obj
+[ 22%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dcache_flush_no_writeback.c.obj
+[ 24%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 24%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dev_llist_insert.c.obj
+[ 25%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_do_ctors.c.obj
+[ 26%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_do_dtors.c.obj
+[ 28%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_ecc_error_inject.c.obj
+[ 28%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 29%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_environ.c.obj
+[ 30%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_errno.c.obj
+[ 31%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_execve.c.obj
+[ 32%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_ecc_exception.c.obj
+[ 33%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 34%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 35%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 35%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_exit.c.obj
+[ 36%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 37%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 38%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 39%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fork.c.obj
+[ 41%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_getchar.c.obj
+[ 41%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 42%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 42%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_gmon.c.obj
+[ 43%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_icache_flush.c.obj
+[ 44%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_gettod.c.obj
+[ 46%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_getpid.c.obj
+[ 46%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 47%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_iic.c.obj
+[ 48%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_icache_flush_all.c.obj
+[ 49%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 49%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_instruction_exception_register.c.obj
+[ 50%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 51%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_iic_isr_register.c.obj
+[ 52%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 53%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_kill.c.obj
+[ 55%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 55%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_log_printf.c.obj
+[ 58%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_open.c.obj
+[ 56%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_load.c.obj
+[ 58%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_main.c.obj
+[ 58%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 59%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_link.c.obj
+[ 60%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_putcharbuf.c.obj
+[ 61%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_remap_uncached.c.obj
+[ 63%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_putchar.c.obj
+[ 63%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_read.c.obj
+[ 64%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_printf.c.obj
+[ 66%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 66%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_settod.c.obj
+[ 67%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_putstr.c.obj
+[ 68%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_sbrk.c.obj
+[ 69%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_rename.c.obj
+[ 69%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_remap_cached.c.obj
+[ 70%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_stat.c.obj
+[ 71%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_tick.c.obj
+[ 73%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 73%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_times.c.obj
+[ 74%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_uncached_free.c.obj
+[ 75%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_cmn_dfl.c.obj
+[ 76%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_cmn_inf.c.obj
+[ 77%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_cmn_msg.c.obj
+[ 77%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_uncached_malloc.c.obj
+[ 78%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_unlink.c.obj
+[ 79%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_wait.c.obj
+[ 79%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_api_niosv.c.obj
+[ 80%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_write.c.obj
+[ 81%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_tls.c.obj
+[ 83%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/mtimer.c.obj
+[ 82%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_vic_isr_wrapper.c.obj
+[ 84%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/os_cpu_c.c.obj
+[ 85%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 86%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 87%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 88%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/intel_niosv_irq.c.obj
+[ 89%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 89%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 90%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_timer_vars.c.obj
+[ 91%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/intel_fpga_platform_api_niosv.c.obj
+[ 92%] Building C object bsp/CMakeFiles/freertos_bsp.dir/alt_sys_init.c.obj
+[ 93%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_timer_ts.c.obj
+[ 94%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_sysid_qsys.c.obj
+[ 95%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_timer_sc.c.obj
+[ 96%] Linking C static library libfreertos_bsp.a
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Creating hello.elf.objdump.
+[ 99%] Creating onchip_memory.hex.
+[100%] Reporting memory available for stack + heap in hello.elf.
+hello.elf
+ * 212.36 KB - Program size (code + initialized data).
+ * 297.36 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex
+14:21:34 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  1%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  2%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/crt0.S.obj
+[  3%] Building ASM object CMakeFiles/freertos_bsp.dir/HAL/src/machine_trap.S.obj
+[  4%] Building C object CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_env_lock.c.obj
+[  5%] Building C object CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_malloc_lock.c.obj
+[  6%] Building C object CMakeFiles/freertos_bsp.dir/FREERTOS/src/heap_wrapper.c.obj
+[  7%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/event_groups.c.obj
+[  8%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/croutine.c.obj
+[  9%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/portable/GCC/RISC-V/port.c.obj
+[ 10%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/list.c.obj
+[ 11%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/queue.c.obj
+[ 11%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/stream_buffer.c.obj
+[ 13%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/timers.c.obj
+[ 13%] Building C object CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/tasks.c.obj
+[ 14%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dev.c.obj
+[ 15%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_close.c.obj
+[ 16%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 17%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 18%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 19%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 20%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_exit.c.obj
+[ 21%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 22%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 23%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 24%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 25%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 25%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 26%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 27%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 28%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 29%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 30%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_open.c.obj
+[ 31%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 32%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 33%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_main.c.obj
+[ 34%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 35%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_read.c.obj
+[ 36%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 37%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_write.c.obj
+[ 38%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/alt_tick.c.obj
+[ 39%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 40%] Building C object CMakeFiles/freertos_bsp.dir/HAL/src/os_cpu_c.c.obj
+[ 41%] Building C object CMakeFiles/freertos_bsp.dir/alt_sys_init.c.obj
+[ 42%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 43%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 44%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 45%] Building C object CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 46%] Linking C static library libfreertos_bsp.a
+[100%] Built target freertos_bsp
+14:21:40 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[  1%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_log_macro.S.obj
+[  2%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/crt0.S.obj
+[  3%] Building ASM object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/machine_trap.S.obj
+[  4%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_env_lock.c.obj
+[  4%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FREERTOS/src/alt_malloc_lock.c.obj
+[  5%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FREERTOS/src/heap_wrapper.c.obj
+[  6%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/croutine.c.obj
+[  7%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/event_groups.c.obj
+[  8%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/list.c.obj
+[  9%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/portable/GCC/RISC-V/port.c.obj
+[ 10%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/queue.c.obj
+[ 11%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/tasks.c.obj
+[ 11%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/timers.c.obj
+[ 12%] Building C object bsp/CMakeFiles/freertos_bsp.dir/FreeRTOS-Kernel/stream_buffer.c.obj
+[ 13%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_close.c.obj
+[ 14%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_rxchan_open.c.obj
+[ 14%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dev.c.obj
+[ 14%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_exit.c.obj
+[ 15%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_dma_txchan_open.c.obj
+[ 16%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_lock.c.obj
+[ 17%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fd_unlock.c.obj
+[ 18%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fcntl.c.obj
+[ 19%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_dev.c.obj
+[ 20%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_flash_dev.c.obj
+[ 20%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fstat.c.obj
+[ 21%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_get_fd.c.obj
+[ 22%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_find_file.c.obj
+[ 23%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_fs_reg.c.obj
+[ 24%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_io_redirect.c.obj
+[ 25%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_ioctl.c.obj
+[ 26%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_irq_handler.c.obj
+[ 27%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_main.c.obj
+[ 28%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_isatty.c.obj
+[ 28%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_lseek.c.obj
+[ 29%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_open.c.obj
+[ 30%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_read.c.obj
+[ 31%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_tick.c.obj
+[ 32%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_release_fd.c.obj
+[ 33%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_ioctl.c.obj
+[ 34%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_write.c.obj
+[ 35%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/alt_usleep.c.obj
+[ 37%] Building C object bsp/CMakeFiles/freertos_bsp.dir/HAL/src/os_cpu_c.c.obj
+[ 37%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_fd.c.obj
+[ 37%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_read.c.obj
+[ 38%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_init.c.obj
+[ 39%] Building C object bsp/CMakeFiles/freertos_bsp.dir/alt_sys_init.c.obj
+[ 40%] Building C object bsp/CMakeFiles/freertos_bsp.dir/drivers/src/altera_avalon_jtag_uart_write.c.obj
+[ 41%] Linking C static library libfreertos_bsp.a
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Creating hello.elf.objdump.
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Creating onchip_memory.hex.
+hello.elf
+ * 214.37 KB - Program size (code + initialized data).
+ * 295.35 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex
+14:22:04 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+14:22:05 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 98%] Built target hello.elf
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Built target create-objdump
+[100%] Built target create-hex
+hello.elf
+ * 214.37 KB - Program size (code + initialized data).
+ * 295.35 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+14:45:11 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+14:45:14 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:12: warning: "SDRAM_BASE" redefined
+   12 | #define SDRAM_BASE 0x04000000
+      | 
+In file included from C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/FREERTOS/inc/FreeRTOSConfig.h:33,
+                 from C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/FreeRTOS-Kernel/include/FreeRTOS.h:64,
+                 from C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:2:
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/system.h:462: note: this is the location of the previous definition
+  462 | #define SDRAM_BASE 0x4000000
+      | 
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c: In function 'prvTask2':
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:46:42: warning: format '%x' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   46 |         printf("memory has been read as %x\n",sdram_p[0]);
+      |                                         ~^    ~~~~~~~~~~
+      |                                          |           |
+      |                                          |           uint32_t {aka long unsigned int}
+      |                                          unsigned int
+      |                                         %lx
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Creating hello.elf.objdump.
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Creating onchip_memory.hex.
+hello.elf
+ * 214.66 KB - Program size (code + initialized data).
+ * 295.05 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex
+15:12:56 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+15:13:00 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:13: warning: "SDRAM_BASE" redefined
+   13 | #define SDRAM_BASE 0x04000000
+      | 
+In file included from C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/FREERTOS/inc/FreeRTOSConfig.h:33,
+                 from C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/FreeRTOS-Kernel/include/FreeRTOS.h:64,
+                 from C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:2:
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/bsp/system.h:462: note: this is the location of the previous definition
+  462 | #define SDRAM_BASE 0x4000000
+      | 
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c: In function 'prvTask2':
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:56:42: warning: format '%x' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   56 |         printf("memory has been read as %x\n",sdram_p[0]);
+      |                                         ~^    ~~~~~~~~~~
+      |                                          |           |
+      |                                          |           uint32_t {aka long unsigned int}
+      |                                          unsigned int
+      |                                         %lx
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Creating hello.elf.objdump.
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Creating onchip_memory.hex.
+hello.elf
+ * 214.67 KB - Program size (code + initialized data).
+ * 295.04 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex
+15:14:46 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+15:14:50 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 98%] Built target hello.elf
+[ 99%] Built target create-objdump
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Built target create-hex
+hello.elf
+ * 214.67 KB - Program size (code + initialized data).
+ * 295.04 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+15:27:29 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+15:27:33 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c: In function 'prvTask2':
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:55:42: warning: format '%x' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   55 |         printf("memory has been read as %x\n",sdram_p[0]);
+      |                                         ~^    ~~~~~~~~~~
+      |                                          |           |
+      |                                          |           uint32_t {aka long unsigned int}
+      |                                          unsigned int
+      |                                         %lx
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Creating hello.elf.objdump.
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Creating onchip_memory.hex.
+hello.elf
+ * 214.67 KB - Program size (code + initialized data).
+ * 295.04 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex
+15:37:10 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+15:37:14 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c: In function 'prvTask2':
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:60:42: warning: format '%x' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   60 |         printf("memory has been read as %x\n",sdram_p[0]);
+      |                                         ~^    ~~~~~~~~~~
+      |                                          |           |
+      |                                          |           uint32_t {aka long unsigned int}
+      |                                          unsigned int
+      |                                         %lx
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Creating hello.elf.objdump.
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Creating onchip_memory.hex.
+hello.elf
+ * 214.70 KB - Program size (code + initialized data).
+ * 295.01 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex
+15:49:49 **** Incremental Build of configuration Default for project bsp ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[100%] Built target freertos_bsp
+15:49:52 **** Incremental Build of configuration Default for project app ****
+"C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
+[ 96%] Built target freertos_bsp
+[ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c: In function 'prvTask2':
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:66:42: warning: format '%x' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   66 |         printf("memory has been read as %x\n",sdram_p[0]);
+      |                                         ~^    ~~~~~~~~~~
+      |                                          |           |
+      |                                          |           uint32_t {aka long unsigned int}
+      |                                          unsigned int
+      |                                         %lx
+[ 98%] Linking C executable hello.elf
+[ 98%] Built target hello.elf
+[ 99%] Creating hello.elf.objdump.
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Creating onchip_memory.hex.
+hello.elf
+ * 215.08 KB - Program size (code + initialized data).
+ * 294.63 KB - Free for stack + heap.
+[100%] Built target niosv-stack-report
+[100%] Built target create-objdump
+[100%] Built target create-hex

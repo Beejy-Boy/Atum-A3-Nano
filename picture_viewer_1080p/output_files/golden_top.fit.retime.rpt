@@ -1,5 +1,5 @@
 Fitter Retime Stage Report for golden_top
-Fri Aug  7 16:15:50 2026
+Mon Aug 10 13:52:45 2026
 Quartus Prime Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
 
 
@@ -133,24 +133,21 @@ Critical Chain Summary for Transfer from clk_dram_ext to nios_system_Inst|iopll|
 ; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HVIOWRRE_X121_Y5_N500_I3886                           ;
 ; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_REDMUX_X121_Y9_N0_I173                                ;
 ; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_HIO_BUFFER_X121_Y9_N0_I6                              ;
-; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_C4_X121_Y9_N0_I6                                      ;
-; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_C4_X121_Y13_N0_I6                                     ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R4_X118_Y17_N0_I1                                     ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X117_Y17_N0_I7                                     ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X117_Y17_N0_I24                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X117_Y17_N0_I19                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R2_X118_Y17_N0_I16                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R1_X120_Y17_N0_I32                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y16_N0_I33                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y15_N0_I33                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y14_N0_I33                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y13_N0_I33                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y12_N0_I33                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y11_N0_I33                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_C1_X120_Y10_N0_I33                                    ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_LOCAL_INTERCONNECT_X120_Y10_N0_I66                    ;
-; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_BLOCK_INPUT_MUX_PASSTHROUGH_X120_Y10_N0_I77           ;
-; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_LAB_RE_X120_Y10_N0_I76                                ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_R6_X117_Y9_N0_I11                                     ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_R6_X111_Y9_N0_I2                                      ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_R6_X105_Y9_N0_I2                                      ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_R6_X99_Y9_N0_I2                                       ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X98_Y9_N0_I6                                       ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R4_X99_Y9_N0_I8                                       ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X102_Y9_N0_I57                                     ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_R12_X103_Y9_N0_I2                                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X114_Y9_N0_I25                                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R0_X114_Y9_N0_I42                                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R1_X115_Y9_N0_I34                                     ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_R4_X116_Y9_N0_I8                                      ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_LOCAL_INTERCONNECT_X119_Y9_N0_I71                     ;
+; Long Path (Critical) ; Bypassed Hyper-Register ;             ; DRAM_DQ[14]~input~_BLOCK_INPUT_MUX_PASSTHROUGH_X119_Y9_N0_I12            ;
+; Long Path (Critical) ;                         ;             ; DRAM_DQ[14]~input~_LAB_RE_X119_Y9_N0_I11                                 ;
 ; Long Path (Critical) ;                         ;             ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[14]|d                  ;
 ; Retiming Restriction ; ALM Register            ; #1          ; nios_system_Inst|sdram|sdram|u_core|sample_data_q[14]                    ;
 +----------------------+-------------------------+-------------+--------------------------------------------------------------------------+
@@ -188,8 +185,8 @@ Info (20030): Parallel compilation is enabled and will use 16 of the 16 processo
 Info: *******************************************************************
 Info: Running Quartus Prime Fitter
     Info: Version 25.3.0 Build 109 09/24/2025 SC Pro Edition
-    Info: Processing started: Fri Aug  7 16:12:23 2026
-    Info: System process ID: 28536
+    Info: Processing started: Mon Aug 10 13:46:35 2026
+    Info: System process ID: 26652
 Info: Command: quartus_fit --read_settings_files=on --write_settings_files=off golden_top -c golden_top
 Info: qfit2_default_script.tcl version: #1
 Info: Project  = golden_top
@@ -197,7 +194,7 @@ Info: Revision = golden_top
 Info (17966): Starting Hyper-Retimer operations.
 Info (18914): The Hyper-Retimer was unable to optimize the design due to retiming restrictions. Run Fast Forward Timing Closure Recommendations to see step-by-step suggestions for design changes and show the estimated performance improvement from making these changes.
 Info (17968): Completed Hyper-Retimer operations.
-Info (18821): Fitter Hyper-Retimer operations ending: elapsed time is 00:00:04
+Info (18821): Fitter Hyper-Retimer operations ending: elapsed time is 00:00:05
 Info: Adding default timing constraints to JTAG signals.  This will help to achieve basic functionality since no such constraints were provided by the user.
 
 

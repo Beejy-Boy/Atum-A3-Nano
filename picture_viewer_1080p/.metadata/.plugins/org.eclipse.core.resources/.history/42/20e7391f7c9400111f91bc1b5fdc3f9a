@@ -9,7 +9,15 @@
 #define TASK1_PRIORITY  (tskIDLE_PRIORITY + 3)
 #define TASK2_PRIORITY  (tskIDLE_PRIORITY + 2)
 #define TASK3_PRIORITY  (tskIDLE_PRIORITY + 1)
+#define LED_BASE 0x00000010
+#define SDRAM_BASE 0x04000000
+
+
 SemaphoreHandle_t g_mutex;
+volatile uint32_t *sdram_p = (volatile uint32_t *) SDRAM_BASE;
+volatile uint32_t *led_p = (volatile uint32_t *) LED_BASE;
+
+
 #define NUM_PRINTS_PER_TASK 5
 int t1_ms_slept = 750 / portTICK_PERIOD_MS;
 int t2_ms_slept = 450 / portTICK_PERIOD_MS;
@@ -25,6 +33,12 @@ void prvTask1(void* pvParameters)
         if (i < NUM_PRINTS_PER_TASK) {
             printf("Hello from task1: %d\n\n", i++);
         }
+        else
+        {
+        	*led_p = 0xA;
+        }
+        printf("writing to memory DEADBEEF\n");
+        sdram_p[0] = 0xDEADBEEF;
         xSemaphoreGive(g_mutex);
         vTaskDelay(ms_slept);
     }
@@ -39,6 +53,7 @@ void prvTask2(void* pvParameters)
         if (i < NUM_PRINTS_PER_TASK) {
             printf("Hello from task2: %d\n\n", i++);
         }
+        printf("memory has been read as %x\n",sdram_p[0]);
         xSemaphoreGive(g_mutex);
         vTaskDelay(ms_slept);
     }
@@ -60,6 +75,7 @@ void prvTask3(void* pvParameters)
 int main(void)
 {
     printf("Hello FreeRTOS from main...\n");
+    fflush(stdout);
     g_mutex = xSemaphoreCreateMutex();
     if (pdFAIL == xTaskCreate( prvTask1, "Task1", TASK_STACKSIZE,
                               &t1_ms_slept, TASK1_PRIORITY, NULL )){

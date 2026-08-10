@@ -21,6 +21,7 @@ set(CMAKE_ASM_COMPILER_ID "GNU")
 # Preprocessor definitions for this target.
 set(CMAKE_TARGET_DEFINITIONS_ASM
   "ALT_LOG_FLAGS=0"
+  "ALT_USE_SMALL_DRIVERS"
   "__freertos_irq_stack_top=__alt_stack_pointer"
   "__hal__"
   )

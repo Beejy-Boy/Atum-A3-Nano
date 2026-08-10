@@ -1,18 +1,26 @@
-17:11:59 **** Incremental Build of configuration Default for project app ****
+15:49:52 **** Incremental Build of configuration Default for project app ****
 "C:\\altera_pro\\25.3\\riscfree\\build_tools\\bin\\make.exe" -j all 
 [ 96%] Built target freertos_bsp
 [ 97%] Building C object CMakeFiles/hello.elf.dir/hello.c.obj
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c: In function 'prvTask2':
+C:/Users/cbrut/AppData/Local/Atum-A3-Nano/picture_viewer_1080p/software/app/hello.c:66:42: warning: format '%x' expects argument of type 'unsigned int', but argument 2 has type 'uint32_t' {aka 'long unsigned int'} [-Wformat=]
+   66 |         printf("memory has been read as %x\n",sdram_p[0]);
+      |                                         ~^    ~~~~~~~~~~
+      |                                          |           |
+      |                                          |           uint32_t {aka long unsigned int}
+      |                                          unsigned int
+      |                                         %lx
 [ 98%] Linking C executable hello.elf
 [ 98%] Built target hello.elf
-[ 99%] Reporting memory available for stack + heap in hello.elf.
-[ 99%] Creating onchip_memory.hex.
-[100%] Creating hello.elf.objdump.
-[100%] Built target create-objdump
+[ 99%] Creating hello.elf.objdump.
+[100%] Reporting memory available for stack + heap in hello.elf.
+[100%] Creating onchip_memory.hex.
 hello.elf
- * 225.55 KB - Program size (code + initialized data).
- * 280.13 KB - Free for stack + heap.
+ * 215.08 KB - Program size (code + initialized data).
+ * 294.63 KB - Free for stack + heap.
 [100%] Built target niosv-stack-report
+[100%] Built target create-objdump
 [100%] Built target create-hex
 
-17:12:03 Build Finished. 0 errors, 0 warnings. (took 4s.106ms)
+15:49:55 Build Finished. 0 errors, 1 warnings. (took 2s.582ms)
 

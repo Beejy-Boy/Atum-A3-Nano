@@ -8,7 +8,7 @@
     <QsysFile>../../nios_system.qsys</QsysFile>
     <QuartusProjectFile>../../golden_top.qpf</QuartusProjectFile>
     <QuartusRevision>golden_top</QuartusRevision>
-    <SystemFileHash>3210e774ae1bab6eb862b14fb6de6556cbe5bbd9fec346b1754e376f85e8cd5e</SystemFileHash>
+    <SystemFileHash>61e52e272cb4113ba5785f7c68cd3cd32c48ec40e737745d9b5360c75f0bd</SystemFileHash>
     <JdiFile>default</JdiFile>
     <Cpu>niosv_g</Cpu>
     <Setting>
@@ -496,7 +496,7 @@
         <SettingName>hal.enable_reduced_device_drivers</SettingName>
         <Identifier>ALT_USE_SMALL_DRIVERS</Identifier>
         <Type>BooleanDefineOnly</Type>
-        <Value>false</Value>
+        <Value>true</Value>
         <DefaultValue>false</DefaultValue>
         <DestinationFile>public_mk_define</DestinationFile>
         <Description>Certain drivers are compiled with reduced functionality to reduce code footprint. Not all drivers observe this setting. The altera_avalon_uart and altera_avalon_jtag_uart drivers switch from interrupt-driven to polled operation. CAUTION: Several device drivers are disabled entirely. These include the altera_avalon_cfi_flash, altera_avalon_epcs_flash_controller, and altera_avalon_lcd_16207 drivers. This can result in certain API (HAL flash access routines) to fail. You can define a symbol provided by each driver to prevent it from being removed. If true, defines ALT_USE_SMALL_DRIVERS.</Description>

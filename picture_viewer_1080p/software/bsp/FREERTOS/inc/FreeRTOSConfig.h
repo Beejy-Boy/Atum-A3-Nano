@@ -176,7 +176,7 @@ to exclude the API function. */
 #define INCLUDE_xTaskGetIdleTaskHandle              OS_TASK_GET_IDLE_TASK_HANDLE_EN
 #define INCLUDE_xEventGroupSetBitFromISR            OS_EVENT_GROUP_SET_BIT_FROM_ISR
 #define INCLUDE_xTaskResumeFromISR                  OS_TASK_RESUME_FROM_ISR_EN
-
+#define configISR_STACK_SIZE_WORDS 512
 /* Normal assert() semantics without relying on the provision of an assert.h
 header file. */
 #define configASSERT( x )                   if( ( x ) == 0 ) {                 \
